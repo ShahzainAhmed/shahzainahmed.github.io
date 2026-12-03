@@ -8,6 +8,7 @@
     <meta name="description"
         content="Shahzain Ahmed, Full Stack Mobile Engineer building healthcare apps with Flutter, FastAPI, and AI integrations. 4 apps live on Google Play and the App Store.">
     <link rel="canonical" href="https://shahzainahmed.dev/">
+    <meta name="theme-color" content="#B91C3C">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -31,977 +32,864 @@
     <meta name="twitter:image:alt"
         content="Shahzain Ahmed, Full Stack Mobile Engineer. Flutter, FastAPI, AI Integrations.">
 
-    <link rel="stylesheet"
-        href="https://cdn.rawgit.com/konpa/devicon/df6431e323547add1b4cf45992913f15286456d3/devicon.min.css">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-    <link rel="icon" href="assets/misc/favicon5.png" type="image/gif" sizes="16x16">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100;400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
-
-
+    <link rel="icon" href="assets/icons/favicon.svg" sizes="any" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32" type="image/x-icon">
+    <link rel="icon" href="assets/icons/icon-192.png" sizes="192x192" type="image/png">
+    <link rel="icon" href="assets/icons/icon-512.png" sizes="512x512" type="image/png">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+    <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
-    <div id="loader" class="center"></div>
-    <div class="scrollTop" onclick="scrollToTop();"></div>
+    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-dart" viewBox="0 0 24 24"><path fill="currentColor" d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z"/></symbol>
+        <symbol id="i-flutter" viewBox="0 0 24 24"><path fill="currentColor" d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></symbol>
+        <symbol id="i-firebase" viewBox="0 0 24 24"><path fill="currentColor" d="M19.455 8.369c-.538-.748-1.778-2.285-3.681-4.569-.826-.991-1.535-1.832-1.884-2.245a146 146 0 0 0-.488-.576l-.207-.245-.113-.133-.022-.032-.01-.005L12.57 0l-.609.488c-1.555 1.246-2.828 2.851-3.681 4.64-.523 1.064-.864 2.105-1.043 3.176-.047.241-.088.489-.121.738-.209-.017-.421-.028-.632-.033-.018-.001-.035-.002-.059-.003a7.46 7.46 0 0 0-2.28.274l-.317.089-.163.286c-.765 1.342-1.198 2.869-1.252 4.416-.07 2.01.477 3.954 1.583 5.625 1.082 1.633 2.61 2.882 4.42 3.611l.236.095.071.025.003-.001a9.59 9.59 0 0 0 2.941.568q.171.006.342.006c1.273 0 2.513-.249 3.69-.742l.008.004.313-.145a9.63 9.63 0 0 0 3.927-3.335c1.01-1.49 1.577-3.234 1.641-5.042.075-2.161-.643-4.304-2.133-6.371m-7.083 6.695c.328 1.244.264 2.44-.191 3.558-1.135-1.12-1.967-2.352-2.475-3.665-.543-1.404-.87-2.74-.974-3.975.48.157.922.366 1.315.622 1.132.737 1.914 1.902 2.325 3.461zm.207 6.022c.482.368.99.712 1.513 1.028-.771.21-1.565.302-2.369.273a8 8 0 0 1-.373-.022c.458-.394.869-.823 1.228-1.279zm1.347-6.431c-.516-1.957-1.527-3.437-3.002-4.398-.647-.421-1.385-.741-2.194-.95.011-.134.026-.268.043-.4.014-.113.03-.216.046-.313.133-.689.332-1.37.589-2.025.099-.25.206-.499.321-.74l.004-.008c.177-.358.376-.719.61-1.105l.092-.152-.003-.001c.544-.851 1.197-1.627 1.942-2.311l.288.341c.672.796 1.304 1.548 1.878 2.237 1.291 1.549 2.966 3.583 3.612 4.48 1.277 1.771 1.893 3.579 1.83 5.375-.049 1.395-.461 2.755-1.195 3.933-.694 1.116-1.661 2.05-2.8 2.708-.636-.318-1.559-.839-2.539-1.599.79-1.575.952-3.28.479-5.072zm-2.575 5.397c-.725.939-1.587 1.55-2.09 1.856-.081-.029-.163-.06-.243-.093l-.065-.026c-1.49-.616-2.747-1.656-3.635-3.01-.907-1.384-1.356-2.993-1.298-4.653.041-1.19.338-2.327.882-3.379.316-.07.638-.114.96-.131l.084-.002c.162-.003.324-.003.478 0 .227.011.454.035.677.07.073 1.513.445 3.145 1.105 4.852.637 1.644 1.694 3.162 3.144 4.515z"/></symbol>
+        <symbol id="i-python" viewBox="0 0 24 24"><path fill="currentColor" d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></symbol>
+        <symbol id="i-fastapi" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></symbol>
+        <symbol id="i-postgresql" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></symbol>
+        <symbol id="i-openai" viewBox="0 0 24 24"><path fill="currentColor" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol>
+        <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></symbol>
+        <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+        <symbol id="i-figma" viewBox="0 0 24 24"><path fill="currentColor" d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+        <symbol id="i-behance" viewBox="0 0 24 24"><path fill="currentColor" d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"/></symbol>
+        <symbol id="i-tiktok" viewBox="-1 -1 26 26"><path fill="#25F4EE" transform="translate(-.75 -.75)" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/><path fill="#FE2C55" transform="translate(.75 .75)" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/><path fill="#000000" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+        <symbol id="i-tiktok-mono" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+        <symbol id="i-googleplay-color" viewBox="0 0 24 24"><path fill="#4285F4" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#34A853" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#FBBC04" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/><path fill="#EA4335" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></symbol>
+        <symbol id="i-file-text" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></g></symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></g></symbol>
+        <symbol id="i-patreon" viewBox="0 0 24 24"><path fill="currentColor" d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></g></symbol>
+        <symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g></symbol>
+        <symbol id="i-arrow-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></g></symbol>
+        <symbol id="i-arrow-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></g></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></g></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></g></symbol>
+        <symbol id="i-briefcase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g></symbol>
+        <symbol id="i-server" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></g></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+        <symbol id="i-plug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></g></symbol>
+        <symbol id="i-cog" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></g></symbol>
+        <symbol id="i-pen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></g></symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></g></symbol>
+        <symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></g></symbol>
+    </svg>
 
-    <!-- header area -->
-    <header id="header">
-        <div class="row m-0">
-            <div class="col-3 bgcolor-black">
-                <nav class="primary-nav navbar-expand-md">
-                    <div class="site-title text-center text-light py-5">
-                        <a href="" class="navbar-brand font-staat font-size-40">Shahzain Ahmed</a>
-                        <!-- <p class="description text-uppercase font-os">Shahzain Ahmed</p> -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header" id="header">
+        <div class="wrap header-inner">
+            <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"></span>Shahzain Ahmed</a>
+            <nav class="primary-nav" aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="#home">Intro</a></li>
+                    <li><a href="#about_me">About</a></li>
+                    <li><a href="#professional_work">Production Apps</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#publications">Publications</a></li>
+                    <li><a href="#contact">Contact Me</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn-primary btn-sm header-cta" href="mailto:shahzainahmed57@gmail.com">
+                <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span class="header-cta-text">Email Me</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"
+                aria-label="Open menu">
+                <svg class="ic ic-open" aria-hidden="true"><use href="#i-menu"/></svg>
+                <svg class="ic ic-close" aria-hidden="true"><use href="#i-x"/></svg>
+            </button>
+        </div>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+            <ul class="wrap">
+                <li><a href="#home">Intro</a></li>
+                <li><a href="#about_me">About</a></li>
+                <li><a href="#professional_work">Production Apps</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- Intro -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <span class="sr-only">Full Stack Mobile Engineer, Flutter Developer, FastAPI &amp; AI
+                            Integrations</span>
+                        <span class="typed" id="typed" aria-hidden="true">Full Stack Mobile Engineer</span>
+                    </p>
+                    <h1 id="hero-title">Shahzain Ahmed</h1>
+                    <p class="lede">Building <mark>mobile apps that ship</mark>, from Flutter UI to FastAPI backend to
+                        the App Store.</p>
+                    <div class="hero-ctas">
+                        <a class="btn btn-primary" href="#professional_work">View production apps
+                            <svg class="ic" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+                        <a class="btn btn-secondary" href="assets/Shahzain_Ahmed_Resume.pdf" target="_blank"
+                            rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-file-text"/></svg>View Resume</a>
                     </div>
-                    <div class="d-flex flex-column">
-                        <a href="#home" class="nav-item nav-link text-white-50 font-os font-size-16 active">Intro</a>
-                        <a href="#about_me"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">About</a>
-                        <a href="#skills" class="nav-item nav-link text-white-50 font-os font-size-16 active">Skills</a>
-                        <a href="#education"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">Education</a>
-                        <a href="#experience"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">Experience</a>
-                        <a href="#projects"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">Projects</a>
-                        <a href="#professional_work"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">Production Apps</a>
-                        <a href="#certifications"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">Certifications</a>
-                        <a href="#publications"
-                            class="nav-item nav-link text-white-50 font-os font-size-16 active">Publications</a>
-                        <a href="#contact" class="nav-item nav-link text-white-50 font-os font-size-16 active">Contact
-                            Me</a>
-                    </div>
+                    <ul class="hero-stats">
+                        <li><strong>3+</strong><span>Years Experience</span></li>
+                        <li><strong>4</strong><span>Apps Live</span></li>
+                        <li><strong>4,400+</strong><span>Automated Tests</span></li>
+                        <li><strong>300+</strong><span>Issues Resolved</span></li>
+                    </ul>
+                    <ul class="social-links">
+                        <li><a class="icon-btn" href="mailto:shahzainahmed57@gmail.com" aria-label="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+                        <li><a class="icon-btn" href="https://www.linkedin.com/in/shahzainahmed/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+                        <li><a class="icon-btn" href="https://github.com/ShahzainAhmed" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+                        <li><a class="icon-btn" href="https://www.behance.net/shahzainahmed" target="_blank" rel="noopener" aria-label="Behance"><svg class="ic" aria-hidden="true"><use href="#i-behance"/></svg></a></li>
+                        <li><a class="icon-btn" href="https://www.patreon.com/ShahzainAhmed" target="_blank" rel="noopener" aria-label="Patreon"><svg class="ic" aria-hidden="true"><use href="#i-patreon"/></svg></a></li>
+                        <li><a class="icon-btn" href="https://www.tiktok.com/@fluttermotionlab" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ic" aria-hidden="true"><use href="#i-tiktok-mono"/></svg></a></li>
+                    </ul>
+                </div>
+
+                <div class="portrait">
+                    <img src="assets/profile-professional-warm-840.webp"
+                        srcset="assets/profile-professional-warm-420.webp 420w, assets/profile-professional-warm-840.webp 840w"
+                        sizes="(max-width: 460px) calc(100vw - 40px), (min-width: 761px) and (max-width: 980px) 33vw, 420px" width="840" height="1050"
+                        alt="Shahzain Ahmed, Full Stack Mobile Engineer"
+                        fetchpriority="high">
+                    <p class="hero-badge">
+                        <span class="hero-badge-icon" aria-hidden="true"><svg class="ic"><use href="#i-layers"/></svg></span>
+                        <span><strong>Full Stack Mobile Engineer</strong> Flutter · FastAPI · AI</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="wrap">
+                <nav class="app-strip" aria-label="Production apps">
+                    <ul>
+                        <li><a href="#app-identify-health">
+                                <img src="assets/production_apps/identifyhealth/identifyhealth1.webp" alt="" width="460"
+                                    height="1000" decoding="async">
+                                <span class="app-strip-name">Identify Health</span>
+                                <span class="app-strip-type">Full Stack Platform</span></a></li>
+                        <li><a href="#app-saned-care-provider">
+                                <img src="assets/production_apps/saned/saned1.webp" alt="" width="460" height="1000"
+                                    decoding="async">
+                                <span class="app-strip-name">Saned Care Provider</span>
+                                <span class="app-strip-type">Physician App</span></a></li>
+                        <li><a href="#app-farabi-lab-home-care">
+                                <img src="assets/production_apps/alfarabi/farabi1.webp" alt="" width="460"
+                                    height="1000" decoding="async">
+                                <span class="app-strip-name">Farabi Lab Home Care</span>
+                                <span class="app-strip-type">Patient App</span></a></li>
+                        <li><a href="#app-chalo-betho">
+                                <img src="assets/production_apps/chalobetho/chalobetho3.webp" alt="" width="460"
+                                    height="1000" decoding="async">
+                                <span class="app-strip-name">Chalo Betho</span>
+                                <span class="app-strip-type">Ride-Hailing App</span></a></li>
+                    </ul>
                 </nav>
             </div>
-        </div>
-        <button class="toggle-button">
-            <span class="fas fa-bars fa-2x"></span>
-        </button>
-
-    </header>
-    <!-- #header area -->
-
-    <main id="site-main">
-        <div class="row m-0">
-            <div class="col-md-9 offset-md-3 px-0">
-
-                <!-- site-banner area -->
-                <section class="site-banner" id="home">
-                    <div class="banner-area   text-center " id="particles-js">
-                        <div class="author  text-center ">
-                            <div class="author-img  text-center"></div>
-                            <h1 class="text-white font-staat font-size-40 text-uppercase py-3 text-center">Shahzain
-                                Ahmed</h1>
-                            <h5 class="text-white font-ram font-size-27 text-center"><span id="typed"></span></h5>
-                            <!-- <div class="hero-actions">
-                                <a href="#projects" class="hero-btn hero-btn-primary">View Projects</a>
-                                <a href="mailto:shahzainahmed57@gmail.com" class="hero-btn hero-btn-secondary">Contact
-                                    Me</a>
-                            </div> -->
-                        </div>
-                    </div>
-                </section>
-                <!-- #site-banner area -->
-
-                <!-- about me area START -->
-                <section class="about px-4 my-5" id="about_me">
-                    <div class="me py-3">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">information</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">About Me</h1>
-                    </div>
-
-                    <div class="about-premium-card">
-                        <div class="about-image-wrap">
-                            <img src="./assets/profile_full.jpg" alt="Shahzain Ahmed" class="img-fluid about_me_image">
-                        </div>
-
-                        <div class="about-content-premium">
-                            <h6 class="text-uppercase font-os font-size-16 text-muted">Full Stack Mobile Engineer</h6>
-                            <h2 class="font-staat">Building healthcare apps that ship, from Flutter UI to FastAPI backend
-                                to the App Store.</h2>
-
-                            <p>
-                                Full Stack Mobile Engineer with 3+ years of Flutter experience and 4 apps live on Google
-                                Play and the App Store. I like owning products end to end, from the first screen to the
-                                backend, the CI pipeline, and the store release.
-                            </p>
-
-                            <p>
-                                Most of my work is in healthcare, where patient data must be protected and apps must
-                                work for everyone. That's shaped how I build: I test heavily, care about accessibility,
-                                and treat security as part of the design.
-                            </p>
-
-                            <div class="about-highlight-grid">
-                                <div><strong>3+</strong><span>Years Experience</span></div>
-                                <div><strong>4</strong><span>Apps Live</span></div>
-                                <div><strong>4,400+</strong><span>Automated Tests</span></div>
-                                <div><strong>300+</strong><span>Issues Resolved</span></div>
-                            </div>
-
-                            <div class="about-info-pills">
-                                <span><i class="fas fa-map-marker-alt"></i> Pakistan</span>
-                                <span><i class="fas fa-mobile-alt"></i> Full Stack Mobile Engineer</span>
-                                <span><i class="fas fa-heartbeat"></i> Healthcare Apps</span>
-                            </div>
-                            <div class="about-links-premium">
-                                <a href="https://github.com/ShahzainAhmed" target="_blank" rel="noopener">
-                                    <i class="devicon-github-plain"></i>
-                                </a>
-
-                                <a href="https://www.linkedin.com/in/ShahzainAhmed" target="_blank" rel="noopener">
-                                    <i class="fab fa-linkedin-in"></i>
-                                </a>
-
-                                <a href="https://www.behance.net/shahzainahmed" target="_blank" rel="noopener">
-                                    <i class="devicon-behance-plain"></i>
-                                </a>
-
-                                <a href="mailto:shahzainahmed57@gmail.com">
-                                    <i class="fas fa-envelope"></i>
-                                </a>
-                            </div>
-
-                            <div class="production-buttons about-cta">
-                                <a href="#contact">
-                                    <i class="fas fa-paper-plane"></i> Contact Me
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                <!-- /about me area END -->
-
-                <!-- ability -->
-                <section class="skill px-4 py-10 bg-light" id="skills">
-                    <div class="ability py-3">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">What are my</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Skills</h1>
-                    </div>
-                    <h2 class="skills-subheading">Core Stack</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item" data-skill="Dart"><i class="devicon-dart-plain fa-4x"></i></div>
-                        <div class="skill-item" data-skill="Flutter"><i class="devicon-flutter-plain fa-4x"></i></div>
-                        <div class="skill-item" data-skill="Firebase"><i class="devicon-firebase-plain fa-4x"></i></div>
-                        <div class="skill-item" data-skill="Python"><i class="devicon-python-plain fa-4x"></i></div>
-                        <div class="skill-item" data-skill="FastAPI"><i class="devicon-fastapi-plain fa-4x"></i></div>
-                        <div class="skill-item" data-skill="PostgreSQL"><i class="devicon-postgresql-plain fa-4x"></i>
-                        </div>
-                        <div class="skill-item" data-skill="OpenAI"><span class="skill-text-badge">OpenAI</span></div>
-                        <div class="skill-item" data-skill="Android"><i class="fab fa-android fa-4x"></i></div>
-                        <div class="skill-item" data-skill="iOS"><i class="fab fa-apple fa-4x"></i></div>
-                        <div class="skill-item" data-skill="GitHub"><i class="fab fa-github fa-4x"></i></div>
-                        <div class="skill-item" data-skill="Figma"><i class="fab fa-figma fa-4x"></i></div>
-                    </div>
-
-                    <div class="skill-groups">
-                        <div class="skill-group">
-                            <h2 class="skill-group-title"><i class="fas fa-mobile-alt"></i> Mobile</h2>
-                            <ul class="skill-chips">
-                                <li>Flutter</li>
-                                <li>Dart</li>
-                                <li>Flutter Web</li>
-                                <li>Cubit/BLoC</li>
-                                <li>GetX</li>
-                                <li>Clean Architecture</li>
-                                <li>GoRouter</li>
-                            </ul>
-                        </div>
-
-                        <div class="skill-group">
-                            <h2 class="skill-group-title"><i class="fas fa-server"></i> Backend</h2>
-                            <ul class="skill-chips">
-                                <li>Python/FastAPI</li>
-                                <li>PostgreSQL</li>
-                                <li>REST APIs</li>
-                                <li>Firebase (Auth, FCM, Crashlytics)</li>
-                                <li>Supabase</li>
-                            </ul>
-                        </div>
-
-                        <div class="skill-group">
-                            <h2 class="skill-group-title"><i class="fas fa-heartbeat"></i> Healthcare</h2>
-                            <ul class="skill-chips">
-                                <li>HIPAA Audit Logging</li>
-                                <li>WCAG 2.2</li>
-                                <li>Apple HealthKit</li>
-                                <li>Google Health Connect</li>
-                                <li>Telehealth</li>
-                            </ul>
-                        </div>
-
-                        <div class="skill-group">
-                            <h2 class="skill-group-title"><i class="fas fa-plug"></i> Integrations</h2>
-                            <ul class="skill-chips">
-                                <li>OpenAI API</li>
-                                <li>Google Maps/Places</li>
-                                <li>Jitsi</li>
-                                <li>Agora</li>
-                                <li>CallKit</li>
-                                <li>Apple Pay</li>
-                                <li>ClickPay</li>
-                                <li>Tap Payments</li>
-                            </ul>
-                        </div>
-
-                        <div class="skill-group">
-                            <h2 class="skill-group-title"><i class="fas fa-cogs"></i> DevOps &amp; Testing</h2>
-                            <ul class="skill-chips">
-                                <li>GitHub Actions</li>
-                                <li>Codemagic</li>
-                                <li>Coolify</li>
-                                <li>Git</li>
-                                <li>flutter_test</li>
-                                <li>bloc_test</li>
-                                <li>pytest</li>
-                                <li>Agile/Scrum</li>
-                            </ul>
-                        </div>
-
-                        <div class="skill-group">
-                            <h2 class="skill-group-title"><i class="fas fa-palette"></i> Design</h2>
-                            <ul class="skill-chips">
-                                <li>Figma</li>
-                                <li>Adobe XD</li>
-                                <li>Adobe Illustrator</li>
-                                <li>UI/UX Design</li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-                <!-- #ability -->
-
-                <!-- Education START -->
-                <section class="services-area px-4 py-5" id="education">
-                    <div class="do py-5">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">Where have I</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Studied</h1>
-                    </div>
-                    <div class="row justify-content-center">
-                        <div class="col-12 education-card-single mb-4 text-center">
-                            <div class="panel border p-4">
-                                <span class="icon text-secondary"><i class="fas fa-university fa-3x sk"></i></span>
-                                <h4 class="font-ram py-4">Bachelor of Engineering in Computer Systems Engineering</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <strong class="text-black">Mehran University of Engineering and
-                                        Technology</strong><br>
-                                    2018 – 2022<br>
-                                    CGPA 3.63/4.00
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                <!-- Education END -->
-
-                <!-- Experience START -->
-                <section class="reference bg-light py-5 px-4" id="experience">
-
-                    <div class="refer py-3">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">What is my</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Experience</h1>
-                    </div>
-
-                    <div class="row mb-5">
-
-                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4 text-center">
-                            <div class="panel border p-4">
-                                <span class="icon text-secondary"><i class="fas fa-layer-group fa-3x sk"></i></span>
-                                <h4 class="font-ram py-4">Full Stack Developer</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <b><i>Bizaffix</i></b> · Remote<br>
-                                    Jul 2026 – Nov 2026<br><br>
-                                    <span class="description">
-                                        Sole developer of Identify Health, building the Flutter patient app, Flutter Web
-                                        provider portal, FastAPI + PostgreSQL backend (218 API endpoints), and Next.js
-                                        website from scratch to production. Developed an OpenAI-powered care flow,
-                                        secured auth with MFA and multi-tenant RBAC, and wrote 4,400+ automated tests
-                                        with CI/CD via GitHub Actions and Codemagic.
-                                    </span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4 text-center">
-                            <div class="panel border p-4">
-                                <span class="icon text-secondary"><i class="fas fa-mobile-alt fa-3x sk"></i></span>
-                                <h4 class="font-ram py-4">Flutter Developer</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <b><i>Bizaffix</i></b> · Remote<br>
-                                    Client: Saned Health, Riyadh<br>
-                                    Sep 2024 – Jun 2026<br><br>
-                                    <span class="description">
-                                        Worked on Saned Care Provider and Farabi Lab Home Care. Delivered both apps'
-                                        first App Store and Google Play launches, resolved 300+ production issues, led
-                                        the Agora-to-Jitsi video migration with iOS CallKit, and integrated Apple Pay,
-                                        ClickPay, and Tap Payments.
-                                    </span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4 text-center">
-                            <div class="panel border p-4">
-                                <span class="icon text-secondary"><i class="fas fa-mobile-alt fa-3x sk"></i></span>
-                                <!-- <span class="icon text-secondary"><i class="devicon-flutter-plain fa-3x sk"></i></span> -->
-                                <h4 class="font-ram py-4">Mobile Application Developer</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <b><i>Renexus Resource Group</i></b><br>
-                                    May 2024 – Sep 2024<br><br>
-                                    <span class="description">
-                                        Maintained and enhanced a cross-platform mobile app, fixing bugs and adding new
-                                        features to improve performance and user experience. Integrated Google Maps for
-                                        location services and Firebase Authentication for secure login. Ensured
-                                        consistent
-                                        functionality across Android and iOS through thorough testing. Followed MVVM and
-                                        GetX architecture for clean, maintainable code and successfully deployed updates
-                                        to
-                                        both the Apple App Store and Google Play Store.
-                                    </span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4 text-center">
-                            <div class="panel border p-4">
-                                <span class="icon text-secondary"><i class="fas fa-laptop-code fa-3x sk"></i></span>
-                                <h4 class="font-ram py-4">Freelance Flutter Developer</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <b><i>Fiverr</i></b> · Remote<br>
-                                    Apr 2023 – May 2024<br><br>
-                                    <span class="description">
-                                        Delivered 4 client projects: custom, responsive Flutter UIs and Adobe XD app
-                                        designs, working directly with clients on requirements, revisions, and delivery.
-                                    </span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4 text-center">
-                            <div class="panel border p-4">
-                                <!-- <span class="icon text-secondary"><i class="devicon-flutter-plain fa-3x sk"></i></span> -->
-                                <span class="icon text-secondary"><i class="fas fa-mobile-alt fa-3x sk"></i></span>
-                                <h4 class="font-ram py-4">Flutter Developer</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <b><i>Zee Palm</i></b> · Internship · Remote<br>
-                                    Mar 2023 – May 2023<br><br>
-                                    <span class="description">
-                                        Implemented MVC architecture and GetX for scalable state management. Translated
-                                        complex UI designs into responsive Flutter code and converted static mockups
-                                        into
-                                        fully functional, dynamic applications.
-                                    </span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-4 col-md-6 col-sm-12 mb-4 text-center">
-                            <div class="panel border p-4">
-                                <span class="icon text-secondary"><i class="fas fa-mobile-alt fa-3x sk"></i></span>
-                                <h4 class="font-ram py-4">Flutter Developer</h4>
-                                <p class="font-ram font-size-16 text-black-50">
-                                    <b><i>Zai Systems</i></b> · Internship · Remote<br>
-                                    Oct 2022 – Feb 2023<br><br>
-                                    <span class="description">
-                                        Developed responsive Flutter interfaces from scratch, integrated Flutter packages
-                                        for interactive features, and improved code quality through refactoring and code
-                                        reviews, using Git and GitHub for version control.
-                                    </span>
-                                </p>
-                            </div>
-                        </div>
-
-                    </div>
-                </section>
-
-
-                <!-- Experience END -->
-
-                <!-- Projects START -->
-                <section class="reference bg-light py-5 px-4" id="projects">
-
-                    <div class="refer py-3 section-heading-modern">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">selected work</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Projects</h1>
-                        <p class="portfolio-section-copy">A curated showcase of Flutter applications, UI concepts,
-                            animations, Firebase integrations, payment flows, and production-focused mobile app work.
-                        </p>
-                    </div>
-
-                    <div class="portfolio-stats">
-                        <div><strong>25+</strong><span>Flutter Projects</span></div>
-                        <div><strong>3+</strong><span>Years Experience</span></div>
-                        <div><strong>iOS + Android</strong><span>Cross Platform</span></div>
-                        <div><strong>Healthcare</strong><span>Production Domain</span></div>
-                    </div>
-
-                    <div class="featured-block-title">
-                        <span>Featured Projects</span>
-                        <small>Latest polished work</small>
-                    </div>
-                    <div id="featured-projects-container" class="featured-projects-grid mb-5"></div>
-
-                    <div class="featured-block-title">
-                        <span>Project Library</span>
-                        <small>Browse the complete collection</small>
-                    </div>
-                    <!-- Dynamic Projects Container -->
-                    <div id="projects-container" class="row mb-4 project-library"></div>
-                </section>
-                <!-- Projects END -->
-
-                <!-- Professional work START -->
-                <section class="professional-work px-4 py-5" id="professional_work">
-                    <div class="work-heading py-3 section-heading-modern">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">real world</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Production Apps</h1>
-                        <p class="portfolio-section-copy">
-                            Production apps I've built and shipped across Android, iOS, and web.
-                        </p>
-                    </div>
-
-                    <div class="production-apps-grid">
-
-                        <!-- Identify Health -->
-                        <div class="production-card reveal-on-scroll">
-                            <div class="production-top">
-                                <span class="production-badge">FULL STACK PLATFORM</span>
-                                <h2 class="font-staat">Identify Health</h2>
-                                <p>
-                                    Sole developer of a healthcare platform with a Flutter patient app, Flutter Web
-                                    provider portal, FastAPI backend, and Next.js website.
-                                </p>
-                            </div>
-
-                            <div class="production-gallery">
-                                <img src="./assets/production_apps/identifyhealth/identifyhealth1.webp"
-                                    alt="Identify Health screenshot" loading="lazy">
-                                <img src="./assets/production_apps/identifyhealth/identifyhealth2.webp"
-                                    alt="Identify Health screenshot" loading="lazy">
-                                <img src="./assets/production_apps/identifyhealth/identifyhealth3.webp"
-                                    alt="Identify Health screenshot" loading="lazy">
-                                <img src="./assets/production_apps/identifyhealth/identifyhealth4.webp"
-                                    alt="Identify Health screenshot" loading="lazy">
-                            </div>
-
-                            <div class="production-features">
-                                <span>Biomedical Assessments</span>
-                                <span>AI Clinical Summaries</span>
-                                <span>Doctor Matching</span>
-                                <span>Care Plans</span>
-                                <span>HIPAA-Aligned</span>
-                            </div>
-
-                            <ul class="production-list">
-                                <li>Built 79 screens across the Flutter patient app and Flutter Web provider portal, plus
-                                    a FastAPI + PostgreSQL backend with 218 API endpoints and HIPAA-aligned audit
-                                    logging.</li>
-
-                                <li>Developed an OpenAI-powered care flow that turns biomedical assessments into AI
-                                    clinical summaries, nearby doctor matches (Google Places), and personalized plan
-                                    tasks, with safety filters and cost controls.</li>
-
-                                <li>Secured auth with email, Google, and Apple sign-in, encrypted TOTP MFA, and
-                                    multi-tenant role-based access for clinics.</li>
-
-                                <li>Wrote 4,400+ automated tests with CI coverage gates and set up Codemagic CI/CD to
-                                    TestFlight and Firebase App Distribution.</li>
-                            </ul>
-                            <div class="production-buttons">
-                                <a href="https://play.google.com/store/apps/details?id=com.identify.health.app"
-                                    target="_blank" rel="noopener">
-                                    <i class="fab fa-google-play"></i> Google Play
-                                </a>
-
-                                <a href="https://identify.health/" target="_blank" rel="noopener">
-                                    <i class="fas fa-globe"></i> Website
-                                </a>
-
-                                <a href="https://webportal.identify.health/" target="_blank" rel="noopener">
-                                    <i class="fas fa-laptop-medical"></i> Provider Portal
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- Saned Care Provider -->
-                        <div class="production-card reveal-on-scroll">
-                            <div class="production-top">
-                                <span class="production-badge">PHYSICIAN APP · SANED HEALTH</span>
-                                <h2 class="font-staat">Saned Care Provider</h2>
-                                <p>
-                                    Saned Health's virtual clinic app for doctors (Riyadh): appointments, patient
-                                    records, video consultations, and chat.
-                                </p>
-                            </div>
-
-                            <div class="production-gallery">
-                                <img src="./assets/production_apps/saned/saned1.webp"
-                                    alt="Saned Care Provider screenshot" loading="lazy">
-                                <img src="./assets/production_apps/saned/saned2.webp"
-                                    alt="Saned Care Provider screenshot" loading="lazy">
-                                <img src="./assets/production_apps/saned/saned3.webp"
-                                    alt="Saned Care Provider screenshot" loading="lazy">
-                                <img src="./assets/production_apps/saned/saned4.webp"
-                                    alt="Saned Care Provider screenshot" loading="lazy">
-                            </div>
-
-                            <div class="production-features">
-                                <span>Consultations</span>
-                                <span>Diagnosis</span>
-                                <span>Clinical Notes</span>
-                                <span>Prescriptions</span>
-                                <span>Sick Leave</span>
-                            </div>
-
-                            <ul class="production-list">
-                                <li>Delivered the app's first App Store and Google Play launches and managed production
-                                    releases, including Firebase, APNs, TestFlight, App Store Connect, and Play
-                                    Console.</li>
-
-                                <li>Led the Agora-to-Jitsi video migration with iOS CallKit synchronization for native
-                                    incoming-call handling.</li>
-
-                                <li>Resolved critical production issues across appointment booking, instant
-                                    consultations, OTP authentication, and payments.</li>
-
-                                <li>Collaborated with backend and QA teams on timezone, booking validation, insurance,
-                                    and payment gateway issues.</li>
-                            </ul>
-                            <div class="production-buttons">
-                                <a href="https://play.google.com/store/apps/details?id=com.sanedhealth.provider&hl=en_US"
-                                    target="_blank" rel="noopener">
-                                    <i class="fab fa-google-play"></i> Google Play
-                                </a>
-
-                                <a href="https://apps.apple.com/us/app/saned-care-provider/id1631325091" target="_blank"
-                                    rel="noopener">
-                                    <i class="fab fa-apple"></i> App Store
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- Farabi Lab Home Care -->
-                        <div class="production-card reveal-on-scroll">
-                            <div class="production-top">
-                                <span class="production-badge">PATIENT APP · AL-FARABI LABS</span>
-                                <h2 class="font-staat">Farabi Lab Home Care</h2>
-                                <p>
-                                    Home healthcare app for Al-Farabi Medical Laboratory, built on Saned Health's
-                                    platform: virtual consultations, home nursing visits, at-home lab tests, and
-                                    subscription plans.
-                                </p>
-                            </div>
-
-                            <div class="production-gallery">
-                                <img src="./assets/production_apps/alfarabi/farabi1.webp"
-                                    alt="Farabi Lab Home Care screenshot" loading="lazy">
-                                <img src="./assets/production_apps/alfarabi/farabi2.webp"
-                                    alt="Farabi Lab Home Care screenshot" loading="lazy">
-                                <img src="./assets/production_apps/alfarabi/farabi3.webp"
-                                    alt="Farabi Lab Home Care screenshot" loading="lazy">
-                                <img src="./assets/production_apps/alfarabi/farabi4.webp"
-                                    alt="Farabi Lab Home Care screenshot" loading="lazy">
-                            </div>
-
-                            <div class="production-features">
-                                <span>Appointment Booking</span>
-                                <span>Payment Integration</span>
-                                <span>Subscription</span>
-                                <span>Insurance</span>
-                            </div>
-
-                            <ul class="production-list">
-                                <li>Delivered the app's first App Store and Google Play launches, including expedited
-                                    reviews and resolving App Store rejections.</li>
-
-                                <li>Integrated Apple Pay, ClickPay, and Tap Payments, and debugged live payment and
-                                    authentication issues.</li>
-
-                                <li>Improved appointment booking, physician filtering, notifications, subscriptions, and
-                                    instant consultation workflows.</li>
-
-                                <li>Managed releases across Preprod, Staging, and Production environments with Flutter
-                                    Flavors.</li>
-                            </ul>
-
-                            <div class="production-buttons">
-                                <a href="https://play.google.com/store/apps/details?id=com.alfarabilab.app&hl=en_US"
-                                    target="_blank" rel="noopener">
-                                    <i class="fab fa-google-play"></i> Google Play
-                                </a>
-
-                                <a href="https://apps.apple.com/us/app/farabi-lab-home-care/id6618148993"
-                                    target="_blank" rel="noopener">
-                                    <i class="fab fa-apple"></i> App Store
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- Chalo Betho -->
-                        <div class="production-card reveal-on-scroll">
-                            <div class="production-top">
-                                <span class="production-badge">RIDE-HAILING APP · RENEXUS</span>
-                                <h2 class="font-staat">Chalo Betho</h2>
-                                <p>
-                                    Ride-hailing app for Pakistan: book rides, choose a vehicle type, and negotiate fares
-                                    with drivers.
-                                </p>
-                            </div>
-
-                            <div class="production-gallery">
-                                <img src="./assets/production_apps/chalobetho/chalobetho1.webp"
-                                    alt="Chalo Betho screenshot" loading="lazy">
-                                <img src="./assets/production_apps/chalobetho/chalobetho2.webp"
-                                    alt="Chalo Betho screenshot" loading="lazy">
-                                <img src="./assets/production_apps/chalobetho/chalobetho3.webp"
-                                    alt="Chalo Betho screenshot" loading="lazy">
-                                <img src="./assets/production_apps/chalobetho/chalobetho4.webp"
-                                    alt="Chalo Betho screenshot" loading="lazy">
-                            </div>
-
-                            <div class="production-features">
-                                <span>Google Maps</span>
-                                <span>Firebase Auth</span>
-                                <span>GetX</span>
-                                <span>MVVM</span>
-                            </div>
-
-                            <ul class="production-list">
-                                <li>Integrated Google Maps API for predictive place search, location tracking, and
-                                    navigation routing.</li>
-
-                                <li>Implemented Firebase Authentication with email and SMS OTP verification, and
-                                    JazzCash payments.</li>
-
-                                <li>Fixed production bugs and managed releases to the App Store and Google Play.</li>
-                            </ul>
-
-                            <div class="production-buttons">
-                                <a href="https://play.google.com/store/apps/details?id=com.chalobethoapp.chalobethoapp"
-                                    target="_blank" rel="noopener">
-                                    <i class="fab fa-google-play"></i> Google Play
-                                </a>
-
-                                <a href="https://apps.apple.com/us/app/chalo-betho/id6502229636" target="_blank"
-                                    rel="noopener">
-                                    <i class="fab fa-apple"></i> App Store
-                                </a>
-                            </div>
-                        </div>
-
-                    </div>
-                </section>
-                <!-- Professional work END -->
-
-                <!-- certifications and achievements BADGES START -->
-                <section class="work py-5 px-4" id="certifications">
-                    <div class="py-3">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">certifications and</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Achievements</h1>
-                    </div>
-                    <div class="row text-center" id="badgeContainer"></div>
-                </section>
-                <!-- certifications and achievements BADGES END -->
-
-                <!-- Publications START -->
-                <section class="news py-5 px-4 bg-light" id="publications">
-                    <div class="py-3">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">Blogs &</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Publications</h1>
-                    </div>
-                    <div class="row">
-                        <div class="col-sm-4 my-3">
-                            <div class="card border-0">
-                                <a href="https://medium.com/@ShahzainAhmed/microsoft-innovative-educator-expert-miee-d3b133facfd3"
-                                    target="_blank">
-                                    <img src="./assets/news/MIEE.PNG" alt="news1" class="card-img-top">
-                                </a>
-                                <div class="card-body">
-                                    <p class="font-ram font-size-16 text-black-50">Technical Blog at
-                                        Medium/@ShahzainAhmed</p>
-                                    <b class="text-uppercase text-dark">Microsoft Innovative Educator Expert
-                                        (MIEE)</b>
-                                    <p class="cart-text text-black-50 text-secondary">
-                                        Are you a teacher looking for new ways to grow professionally and engage
-                                        your
-                                        students? then this program is for you.
-                                        Microsoft Innovative Educator Expert (MIEE) is a Global program ...
-                                    </p>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                <!-- Publications END -->
-
-                <!-- Contact START -->
-                <section class="contact py-5 px-4" id="contact">
-                    <div class="py-3">
-                        <h5 class="text-uppercase font-os font-size-16 text-muted">Get in</h5>
-                        <h1 class="text-uppercase font-staat font-size-34">Touch</h1>
-                    </div>
-
-                    <p class="contact-intro">
-                        Open to Flutter and full-stack mobile roles in Pakistan, KSA, UAE, and remote international
-                        teams.
-                    </p>
-
-                    <div class="production-buttons contact-cta">
-                        <a href="mailto:shahzainahmed57@gmail.com">
-                            <i class="fas fa-envelope"></i> Email Me
-                        </a>
-                    </div>
-
-                    <div class="contact-links">
-                        <a class="contact-card" href="https://www.linkedin.com/in/shahzainahmed/" target="_blank"
-                            rel="noopener">
-                            <span class="contact-card-icon"><i class="fab fa-linkedin-in"></i></span>
-                            <span class="contact-card-name">LinkedIn</span>
-                            <span class="contact-card-handle">linkedin.com/in/shahzainahmed</span>
-                        </a>
-
-                        <a class="contact-card" href="https://github.com/ShahzainAhmed" target="_blank" rel="noopener">
-                            <span class="contact-card-icon"><i class="fab fa-github"></i></span>
-                            <span class="contact-card-name">GitHub</span>
-                            <span class="contact-card-handle">github.com/ShahzainAhmed</span>
-                        </a>
-
-                        <a class="contact-card" href="https://www.patreon.com/ShahzainAhmed" target="_blank"
-                            rel="noopener">
-                            <span class="contact-card-icon"><i class="fab fa-patreon"></i></span>
-                            <span class="contact-card-name">Patreon</span>
-                            <span class="contact-card-handle">patreon.com/ShahzainAhmed</span>
-                        </a>
-
-                        <a class="contact-card" href="https://www.behance.net/shahzainahmed" target="_blank"
-                            rel="noopener">
-                            <span class="contact-card-icon"><i class="fab fa-behance"></i></span>
-                            <span class="contact-card-name">Behance</span>
-                            <span class="contact-card-handle">behance.net/shahzainahmed</span>
-                        </a>
-                    </div>
-
-                    <!-- <p class="contact-note">Based in Karachi, Pakistan · Usually replies within 24 hours</p> -->
-                </section>
-                <!-- Contact END -->
-
-                <!-- Footer -->
-                <footer id="footer" class="pt-5 px-3">
-                    <div id="contact_us">
-
-                        <div class="row t py-5">
-                            <div class="col-sm-4 my-5 text-center">
-                                <h6 class="font-ram font-size-16 text-black-50">&copy;2026 Shahzain Ahmed. All
-                                    rights
-                                    reserved</h6>
-                            </div>
-                            <div class="col-sm-4 my-4 text-center">
-                                <div class="footer-title">
-                                    <a href="#" class="navbar-brand font-staat font-size-40 text-dark">SHAHZAIN
-                                        AHMED</a>
-                                    <p class="description font-os font-size-16 text-black-50 text-uppercase">
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="col-sm-4 my-5 text-center">
-                                <a href="mailto:shahzainahmed57@gmail.com" target="_blank" aria-label="Email">
-                                    <span class="mr-3 text-dark"><i class="fas fa-envelope"></i></span></a>
-                                <a href="https://github.com/ShahzainAhmed" target="_blank" aria-label="GitHub"><span
-                                        class="mr-3 text-dark"><i class="fab fa-github"></i></span></a>
-                                <a href="https://www.behance.net/shahzainahmed" target="_blank" aria-label="Behance"><span
-                                        class="mr-3 text-dark"><i class="fab fa-behance"></i></span></a>
-                                <a href="https://www.linkedin.com/in/shahzainahmed/" target="_blank"
-                                    aria-label="LinkedIn"><span class="mr-3 text-dark"><i
-                                            class="fab fa-linkedin"></i></span></a>
-                                <a href="https://www.patreon.com/ShahzainAhmed" target="_blank" rel="noopener"
-                                    aria-label="Patreon"><span class="mr-3 text-dark"><i
-                                            class="fab fa-patreon"></i></span></a>
-                            </div>
-                        </div>
-                    </div>
-                </footer>
-
-            </div>
-        </div>
-    </main>
-
-    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
-        integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
-        integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
-        crossorigin="anonymous"></script>
-
-    <!-- For Particles -->
-    <script src="./particles.min.js"></script>
-    <script src="./app.js"></script>
-    <script src="./jquery-3.2.1.min.js"></script>
-    <!-- <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script>
-    particlesJS.load('particles-js', 'particles.json',
-    function(){
-        console.log('particles.json loaded...')
-    })
-</script> -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/js/all.min.js"
-        integrity="sha256-MAgcygDRahs+F/Nk5Vz387whB4kSK9NXlDN3w58LLq0=" crossorigin="anonymous"></script>
-
-    <script src="./vendor/typed/typed.min.js"></script>
-
-    <script src="./index.js"></script>
-
-    <!-- <script>
-        document.onreadystatechange = function () {
-            if (document.readyState !== "complete") {
-                document.querySelector(
-                    "body").style.visibility = "hidden";
-                document.querySelector(
-                    "#loader").style.visibility = "visible";
-            } else {
-                document.querySelector(
-                    "#loader").style.display = "none";
-                document.querySelector(
-                    "body").style.visibility = "visible";
-            }
-        }; 
-    </script> -->
-    <script>
-        window.addEventListener("DOMContentLoaded", function () {
-            const loader = document.querySelector("#loader");
-            if (loader) {
-                loader.style.display = "none";
-            }
-
-            document.body.style.visibility = "visible";
-        });
-    </script>
-    <script src="projects_data.js"></script>
-    <script>
-        const projectContainer = document.getElementById("projects-container");
-        const featuredContainer = document.getElementById("featured-projects-container");
-        const latestProjects = [...projects].reverse();
-        const featuredProjects = latestProjects.slice(0, 3);
-        const libraryProjects = latestProjects.slice(3);
-
-        function getProjectCategory(project) {
-            const text = `${project.title} ${project.description}`.toLowerCase();
-            if (text.includes("ai") || text.includes("chatbot")) return "AI App";
-            if (text.includes("firebase") || text.includes("stripe") || text.includes("payment")) return "Full Stack";
-            if (text.includes("travel")) return "Travel UI";
-            if (text.includes("car") || text.includes("motorbike")) return "Automotive UI";
-            if (text.includes("art") || text.includes("gallery") || text.includes("exhibition")) return "Creative UI";
-            return "Flutter UI";
-        }
-
-        function projectButtons(project) {
-            return `
-                <div class="project-links modern-project-links">
-                    <a href="${project.github}" target="_blank" class="btn btn-sm btn-dark mt-3" rel="noopener">
-                        <i class="fab fa-github mr-2"></i> Source Code
-                    </a>
-                    <a href="${project.demo}" target="_blank" class="btn btn-sm btn-outline-dark mt-3" rel="noopener">
-                        <i class="fab fa-linkedin-in mr-2"></i> Preview
-                    </a>
+        </section>
+
+        <!-- About -->
+        <section class="section section-alt" id="about_me" aria-labelledby="about-title">
+            <div class="wrap about-wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">information</p>
+                    <h2 id="about-title">About Me</h2>
                 </div>
-            `;
-        }
-
-        featuredProjects.forEach((project) => {
-            const html = `
-                <article class="featured-project-card reveal-on-scroll">
-                    <div class="featured-image-wrap">
-                        <img src="${project.image}" alt="${project.title}" loading="eager">
+                <div class="about-layout">
+                <div class="about-body" data-reveal>
+                    <p class="about-role">Full Stack Mobile Engineer</p>
+                    <p>
+                        Full Stack Mobile Engineer with 3+ years of Flutter experience and 4 apps live on Google
+                        Play and the App Store. I like owning products end to end, from the first screen to the
+                        backend, the CI pipeline, and the store release.
+                    </p>
+                    <p>
+                        Most of my work is in healthcare, where patient data must be protected and apps must
+                        work for everyone. That's shaped how I build: I test heavily, care about accessibility,
+                        and treat security as part of the design.
+                    </p>
+                    <ul class="pills">
+                        <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Pakistan</li>
+                        <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Full Stack Mobile Engineer</li>
+                        <li><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg>Healthcare Apps</li>
+                    </ul>
+                    <a class="btn btn-primary" href="#contact">
+                        <svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>Contact Me</a>
+                </div>
+                <div class="stack-diagram" data-reveal>
+                    <div class="stack-head">
+                        <p class="kicker">How I ship</p>
+                        <h3>From first screen to store release</h3>
                     </div>
-                    <div class="featured-project-body">
-                        <span class="project-category-pill">${getProjectCategory(project)}</span>
-                        <h3>${project.title}</h3>
-                        <p>${project.description}</p>
-                        ${projectButtons(project)}
+                    <svg class="sd-horizontal" viewBox="0 17 386 274" role="img"
+                        aria-label="A five-step journey from build to release. Step 1, build the UI in Flutter. Step 2, build the API with FastAPI. Step 3, add data and AI with PostgreSQL and OpenAI. Step 4, run CI/CD with Codemagic. Step 5, release to the App Store and Google Play.">
+                        <g class="sd-links">
+                            <path d="M64 104 H84"/>
+                            <path d="M154 104 C168 104 168 46 182 46"/>
+                            <path d="M154 104 C168 104 168 162 182 162"/>
+                            <path d="M270 46 C284 46 284 104 298 104"/>
+                            <path d="M270 162 C284 162 284 104 298 104"/>
+                            <path d="M341 130 V216"/>
+                        </g>
+                        <g class="sd-flow">
+                            <circle r="4.5">
+                                <animateMotion id="sd-run-db" begin="0s;sd-run-ai.end+1.2s" dur="4.02s" fill="freeze" calcMode="linear"
+                                    keyPoints="0;0.0124;0.0539;0.1992;0.3392;0.5218;0.6618;0.805;0.9834;1" keyTimes="0;0.005;0.0714;0.1295;0.3535;0.4266;0.6506;0.7079;0.9934;1"
+                                    path="M58 104 H154 C168 104 168 46 182 46 H270 C284 46 284 104 298 104 H341 V224"/>
+                                <animateMotion id="sd-run-ai" begin="sd-run-db.end+1.2s" dur="4.02s" fill="freeze" calcMode="linear"
+                                    keyPoints="0;0.0124;0.0539;0.1992;0.3392;0.5218;0.6618;0.805;0.9834;1" keyTimes="0;0.005;0.0714;0.1295;0.3535;0.4266;0.6506;0.7079;0.9934;1"
+                                    path="M58 104 H154 C168 104 168 162 182 162 H270 C284 162 284 104 298 104 H341 V224"/>
+                            </circle>
+                        </g>
+                        <g class="sd-node">
+                            <rect class="sd-phone-body" x="2" y="42" width="62" height="124" rx="14"/>
+                            <path class="sd-phone-ear" d="M26 53 H40"/>
+                            <rect class="sd-skel" x="11" y="64" width="44" height="18" rx="5"/>
+                            <rect class="sd-skel" x="11" y="124" width="30" height="6" rx="3"/>
+                            <rect class="sd-skel" x="11" y="140" width="44" height="14" rx="7"/>
+                            <text x="33" y="104">Flutter</text>
+                        </g>
+                        <g class="sd-node"><rect x="84" y="78" width="70" height="52" rx="13"/><text x="119" y="104">FastAPI</text></g>
+                        <g class="sd-node"><rect x="182" y="24" width="88" height="44" rx="12"/><text x="226" y="46">PostgreSQL</text></g>
+                        <g class="sd-node"><rect x="182" y="140" width="88" height="44" rx="12"/><text x="226" y="162">OpenAI</text></g>
+                        <g class="sd-node">
+                            <rect x="298" y="78" width="86" height="52" rx="13"/>
+                            <text x="341" y="96">Codemagic</text>
+                            <text class="sd-sub" x="341" y="113">CI/CD</text>
+                        </g>
+                        <g class="sd-node">
+                            <rect x="2" y="216" width="382" height="54" rx="14"/>
+                            <use class="sd-apple" href="#i-apple" x="89" y="233" width="20" height="20"/>
+                            <use href="#i-googleplay-color" x="117" y="234" width="18" height="18"/>
+                            <text class="sd-start" x="147" y="243">App Store · Google Play</text>
+                        </g>
+                        <g class="sd-steps">
+                            <text x="33" y="179">1 · Build UI</text>
+                            <text x="119" y="143">2 · Build API</text>
+                            <text x="226" y="104">3 · Data &amp; AI</text>
+                            <text x="311" y="149">4 · CI/CD</text>
+                            <text x="193" y="283">5 · Release</text>
+                        </g>
+                    </svg>
+                    <svg class="sd-vertical" viewBox="0 0 286 512" role="img"
+                        aria-label="A five-step journey from build to release. Step 1, build the UI in Flutter. Step 2, build the API with FastAPI. Step 3, add data and AI with PostgreSQL and OpenAI. Step 4, run CI/CD with Codemagic. Step 5, release to the App Store and Google Play.">
+                        <g class="sd-links">
+                            <path d="M143 116 V144"/>
+                            <path d="M143 192 C143 220 70 220 70 248"/>
+                            <path d="M143 192 C143 220 216 220 216 248"/>
+                            <path d="M70 294 C70 322 143 322 143 350"/>
+                            <path d="M216 294 C216 322 143 322 143 350"/>
+                            <path d="M143 402 V430"/>
+                        </g>
+                        <g class="sd-flow">
+                            <circle r="4.5">
+                                <animateMotion id="sd-vrun-db" begin="0s;sd-vrun-ai.end+1.2s" dur="3.88s" fill="freeze" calcMode="linear"
+                                    keyPoints="0;0.0146;0.0828;0.1996;0.4367;0.5487;0.7858;0.9124;0.9805;1" keyTimes="0;0.0052;0.1015;0.1427;0.4776;0.5172;0.8521;0.8968;0.9931;1"
+                                    path="M143 110 V192 C143 220 70 220 70 248 V294 C70 322 143 322 143 350 V438"/>
+                                <animateMotion id="sd-vrun-ai" begin="sd-vrun-db.end+1.2s" dur="3.88s" fill="freeze" calcMode="linear"
+                                    keyPoints="0;0.0146;0.0828;0.1996;0.4367;0.5487;0.7858;0.9124;0.9805;1" keyTimes="0;0.0052;0.1015;0.1427;0.4776;0.5172;0.8521;0.8968;0.9931;1"
+                                    path="M143 110 V192 C143 220 216 220 216 248 V294 C216 322 143 322 143 350 V438"/>
+                            </circle>
+                        </g>
+                        <g class="sd-node">
+                            <rect class="sd-phone-body" x="109" y="4" width="68" height="112" rx="14"/>
+                            <path class="sd-phone-ear" d="M136 15 H150"/>
+                            <rect class="sd-skel" x="119" y="25" width="48" height="16" rx="5"/>
+                            <rect class="sd-skel" x="119" y="79" width="32" height="6" rx="3"/>
+                            <rect class="sd-skel" x="119" y="93" width="48" height="13" rx="6.5"/>
+                            <text x="143" y="60">Flutter</text>
+                        </g>
+                        <g class="sd-node"><rect x="88" y="144" width="110" height="48" rx="13"/><text x="143" y="168">FastAPI</text></g>
+                        <g class="sd-node"><rect x="8" y="248" width="124" height="46" rx="12"/><text x="70" y="271">PostgreSQL</text></g>
+                        <g class="sd-node"><rect x="154" y="248" width="124" height="46" rx="12"/><text x="216" y="271">OpenAI</text></g>
+                        <g class="sd-node">
+                            <rect x="88" y="350" width="110" height="52" rx="13"/>
+                            <text x="143" y="367">Codemagic</text>
+                            <text class="sd-sub" x="143" y="386">CI/CD</text>
+                        </g>
+                        <g class="sd-node">
+                            <rect x="2" y="430" width="282" height="54" rx="14"/>
+                            <use class="sd-apple" href="#i-apple" x="32" y="447" width="20" height="20"/>
+                            <use href="#i-googleplay-color" x="59" y="448" width="18" height="18"/>
+                            <text class="sd-start" x="88" y="457">App Store · Google Play</text>
+                        </g>
+                        <g class="sd-steps">
+                            <text class="sd-start" x="208" y="60">1 · Build UI</text>
+                            <text class="sd-start" x="208" y="168">2 · Build API</text>
+                            <text x="143" y="309">3 · Data &amp; AI</text>
+                            <text class="sd-start" x="208" y="376">4 · CI/CD</text>
+                            <text x="143" y="499">5 · Release</text>
+                        </g>
+                    </svg>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Production Apps -->
+        <section class="section" id="professional_work" aria-labelledby="apps-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">real world</p>
+                    <h2 id="apps-title">Production Apps</h2>
+                    <p class="section-intro">Production apps I've built and shipped across Android, iOS, and web.</p>
+                </div>
+
+                <!-- Identify Health -->
+                <article class="case" id="app-identify-health" aria-labelledby="case-identify-health" data-reveal>
+                    <div class="case-media">
+                        <div class="shots" role="group" aria-label="Identify Health screenshots">
+                            <img src="assets/production_apps/identifyhealth/identifyhealth1.webp"
+                                alt="Identify Health app: daily care and check-ins home screen" width="460"
+                                height="1000" loading="lazy" decoding="async">
+                            <img src="assets/production_apps/identifyhealth/identifyhealth2.webp"
+                                alt="Identify Health app: AI-powered health summary" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/identifyhealth/identifyhealth3.webp"
+                                alt="Identify Health app: personalized health plan" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/identifyhealth/identifyhealth4.webp"
+                                alt="Identify Health app: AI health chatbot" width="460" height="1000" loading="lazy"
+                                decoding="async">
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <p class="case-label">FULL STACK PLATFORM</p>
+                        <h3 id="case-identify-health">Identify Health</h3>
+                        <p class="case-intro">
+                            Sole developer of a healthcare platform with a Flutter patient app, Flutter Web provider
+                            portal, FastAPI backend, and Next.js website.
+                        </p>
+                        <ul class="tags">
+                            <li>Biomedical Assessments</li>
+                            <li>AI Clinical Summaries</li>
+                            <li>Doctor Matching</li>
+                            <li>Care Plans</li>
+                            <li>HIPAA-Aligned</li>
+                        </ul>
+                        <ul class="checklist">
+                            <li>Built 79 screens across the Flutter patient app and Flutter Web provider portal, plus a
+                                FastAPI + PostgreSQL backend with 218 API endpoints and HIPAA-aligned audit logging.</li>
+                            <li>Developed an OpenAI-powered care flow that turns biomedical assessments into AI clinical
+                                summaries, nearby doctor matches (Google Places), and personalized plan tasks, with
+                                safety filters and cost controls.</li>
+                            <li>Secured auth with email, Google, and Apple sign-in, encrypted TOTP MFA, and
+                                multi-tenant role-based access for clinics.</li>
+                            <li>Wrote 4,400+ automated tests with CI coverage gates and set up Codemagic CI/CD to
+                                TestFlight and Firebase App Distribution.</li>
+                        </ul>
+                        <div class="case-links">
+                            <a class="btn btn-app" href="https://play.google.com/store/apps/details?id=com.identify.health.app" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-googleplay-color"/></svg>Google Play</a>
+                            <a class="btn btn-app" href="https://identify.health/" target="_blank"
+                                rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>Website</a>
+                            <a class="btn btn-app" href="https://webportal.identify.health/"
+                                target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-monitor"/></svg>Provider Portal</a>
+                        </div>
                     </div>
                 </article>
-            `;
-            featuredContainer.insertAdjacentHTML("beforeend", html);
-        });
 
-        libraryProjects.forEach((project) => {
-            const html = `
-                <div class="col-md-4 col-sm-6 mb-4 text-center reveal-on-scroll">
-                    <div class="panel border p-4 modern-project-card">
-                        <span class="project-category-pill">${getProjectCategory(project)}</span>
-                        <div class="project-image">
-                            <img src="${project.image}" alt="${project.title}" loading="lazy">
+                <!-- Saned Care Provider -->
+                <article class="case" id="app-saned-care-provider" aria-labelledby="case-saned-care-provider"
+                    data-reveal>
+                    <div class="case-media">
+                        <div class="shots" role="group" aria-label="Saned Care Provider screenshots">
+                            <img src="assets/production_apps/saned/saned1.webp"
+                                alt="Saned Care Provider app: physician home dashboard" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/saned/saned2.webp"
+                                alt="Saned Care Provider app: appointments list" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/saned/saned3.webp"
+                                alt="Saned Care Provider app: appointment details with clinical sections" width="460"
+                                height="1000" loading="lazy" decoding="async">
+                            <img src="assets/production_apps/saned/saned4.webp"
+                                alt="Saned Care Provider app: patients list" width="460" height="1000" loading="lazy"
+                                decoding="async">
                         </div>
-                        <h4 class="font-ram py-2">${project.title}</h4>
-                        <div class="project-content">
-                            <p class="font-ram font-size-16 text-black-50">${project.description}</p>
+                    </div>
+                    <div class="case-body">
+                        <p class="case-label">PHYSICIAN APP · SANED HEALTH</p>
+                        <h3 id="case-saned-care-provider">Saned Care Provider</h3>
+                        <p class="case-intro">
+                            Saned Health's virtual clinic app for doctors (Riyadh): appointments, patient records,
+                            video consultations, and chat.
+                        </p>
+                        <ul class="tags">
+                            <li>Consultations</li>
+                            <li>Diagnosis</li>
+                            <li>Clinical Notes</li>
+                            <li>Prescriptions</li>
+                            <li>Sick Leave</li>
+                        </ul>
+                        <ul class="checklist">
+                            <li>Delivered the app's first App Store and Google Play launches and managed production
+                                releases, including Firebase, APNs, TestFlight, App Store Connect, and Play Console.</li>
+                            <li>Led the Agora-to-Jitsi video migration with iOS CallKit synchronization for native
+                                incoming-call handling.</li>
+                            <li>Resolved critical production issues across appointment booking, instant consultations,
+                                OTP authentication, and payments.</li>
+                            <li>Collaborated with backend and QA teams on timezone, booking validation, insurance, and
+                                payment gateway issues.</li>
+                        </ul>
+                        <div class="case-links">
+                            <a class="btn btn-app" href="https://play.google.com/store/apps/details?id=com.sanedhealth.provider&amp;hl=en_US" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-googleplay-color"/></svg>Google Play</a>
+                            <a class="btn btn-app" href="https://apps.apple.com/us/app/saned-care-provider/id1631325091" target="_blank" rel="noopener"><svg class="ic ic-apple" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
                         </div>
-                        ${projectButtons(project)}
+                    </div>
+                </article>
+
+                <!-- Farabi Lab Home Care -->
+                <article class="case" id="app-farabi-lab-home-care" aria-labelledby="case-farabi-lab-home-care"
+                    data-reveal>
+                    <div class="case-media">
+                        <div class="shots" role="group" aria-label="Farabi Lab Home Care screenshots">
+                            <img src="assets/production_apps/alfarabi/farabi1.webp"
+                                alt="Farabi Lab Home Care app: sign-in screen" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/alfarabi/farabi2.webp"
+                                alt="Farabi Lab Home Care app: booking a video consultation with a general practitioner"
+                                width="460" height="1000" loading="lazy" decoding="async">
+                            <img src="assets/production_apps/alfarabi/farabi3.webp"
+                                alt="Farabi Lab Home Care app: doctor profile" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/alfarabi/farabi4.webp"
+                                alt="Farabi Lab Home Care app: at-home blood test package" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <p class="case-label">PATIENT APP · AL-FARABI LABS</p>
+                        <h3 id="case-farabi-lab-home-care">Farabi Lab Home Care</h3>
+                        <p class="case-intro">
+                            Home healthcare app for Al-Farabi Medical Laboratory, built on Saned Health's platform:
+                            virtual consultations, home nursing visits, at-home lab tests, and subscription plans.
+                        </p>
+                        <ul class="tags">
+                            <li>Appointment Booking</li>
+                            <li>Payment Integration</li>
+                            <li>Subscription</li>
+                            <li>Insurance</li>
+                        </ul>
+                        <ul class="checklist">
+                            <li>Delivered the app's first App Store and Google Play launches, including expedited
+                                reviews and resolving App Store rejections.</li>
+                            <li>Integrated Apple Pay, ClickPay, and Tap Payments, and debugged live payment and
+                                authentication issues.</li>
+                            <li>Improved appointment booking, physician filtering, notifications, subscriptions, and
+                                instant consultation workflows.</li>
+                            <li>Managed releases across Preprod, Staging, and Production environments with Flutter
+                                Flavors.</li>
+                        </ul>
+                        <div class="case-links">
+                            <a class="btn btn-app" href="https://play.google.com/store/apps/details?id=com.alfarabilab.app&amp;hl=en_US" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-googleplay-color"/></svg>Google Play</a>
+                            <a class="btn btn-app" href="https://apps.apple.com/us/app/farabi-lab-home-care/id6618148993" target="_blank" rel="noopener"><svg class="ic ic-apple" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Chalo Betho -->
+                <article class="case" id="app-chalo-betho" aria-labelledby="case-chalo-betho" data-reveal>
+                    <div class="case-media">
+                        <div class="shots" role="group" aria-label="Chalo Betho screenshots">
+                            <img src="assets/production_apps/chalobetho/chalobetho1.webp"
+                                alt="Chalo Betho app: sign-up with phone number OTP verification" width="460"
+                                height="1000" loading="lazy" decoding="async">
+                            <img src="assets/production_apps/chalobetho/chalobetho2.webp"
+                                alt="Chalo Betho app: referral code and invite friends screens" width="460"
+                                height="1000" loading="lazy" decoding="async">
+                            <img src="assets/production_apps/chalobetho/chalobetho3.webp"
+                                alt="Chalo Betho app: home screen for choosing a ride" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                            <img src="assets/production_apps/chalobetho/chalobetho4.webp"
+                                alt="Chalo Betho app: fare offer and vehicle selection" width="460" height="1000"
+                                loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <p class="case-label">RIDE-HAILING APP · RENEXUS</p>
+                        <h3 id="case-chalo-betho">Chalo Betho</h3>
+                        <p class="case-intro">
+                            Ride-hailing app for Pakistan: book rides, choose a vehicle type, and negotiate fares with
+                            drivers.
+                        </p>
+                        <ul class="tags">
+                            <li>Google Maps</li>
+                            <li>Firebase Auth</li>
+                            <li>GetX</li>
+                            <li>MVVM</li>
+                        </ul>
+                        <ul class="checklist">
+                            <li>Integrated Google Maps API for predictive place search, location tracking, and
+                                navigation routing.</li>
+                            <li>Implemented Firebase Authentication with email and SMS OTP verification, and JazzCash
+                                payments.</li>
+                            <li>Fixed production bugs and managed releases to the App Store and Google Play.</li>
+                        </ul>
+                        <div class="case-links">
+                            <a class="btn btn-app" href="https://play.google.com/store/apps/details?id=com.chalobethoapp.chalobethoapp" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-googleplay-color"/></svg>Google Play</a>
+                            <a class="btn btn-app" href="https://apps.apple.com/us/app/chalo-betho/id6502229636" target="_blank" rel="noopener"><svg class="ic ic-apple" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">What is my</p>
+                    <h2 id="experience-title">Experience</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="tl-item" data-reveal>
+                        <p class="tl-date">Sep 2024 – Present</p>
+                        <div class="tl-card">
+                            <h3>Bizaffix</h3>
+                            <p class="tl-meta">Remote · Sep 2024 – Present</p>
+                            <ol class="roles">
+                                <li class="role">
+                                    <h4>Full Stack Developer </h4>
+                                    <p class="role-meta">Jul 2026 – Present</p>
+                                    <p>Sole developer of Identify Health, building the Flutter patient app, Flutter Web
+                                        provider portal, FastAPI + PostgreSQL backend (218 API endpoints), and Next.js
+                                        website from scratch to production. Developed an OpenAI-powered care flow, secured
+                                        auth with MFA and multi-tenant RBAC, and wrote 4,400+ automated tests with CI/CD via
+                                        GitHub Actions and Codemagic.</p>
+                                </li>
+                                <li class="role">
+                                    <h4>Flutter Developer</h4>
+                                    <p class="role-meta">Sep 2024 – Jun 2026 · Client: Saned Health, Riyadh</p>
+                                    <p>Worked on Saned Care Provider and Farabi Lab Home Care. Delivered both apps' first
+                                        App Store and Google Play launches, resolved 300+ production issues, led the
+                                        Agora-to-Jitsi video migration with iOS CallKit, and integrated Apple Pay, ClickPay,
+                                        and Tap Payments.</p>
+                                </li>
+                            </ol>
+                        </div>
+                    </li>
+                    <li class="tl-item" data-reveal>
+                        <p class="tl-date">May 2024 – Sep 2024</p>
+                        <div class="tl-card">
+                            <h3>Mobile Application Developer</h3>
+                            <p class="tl-meta"><strong>Renexus Resource Group</strong></p>
+                            <p>Maintained and enhanced a cross-platform mobile app, fixing bugs and adding new features
+                                to improve performance and user experience. Integrated Google Maps for location services
+                                and Firebase Authentication for secure login. Ensured consistent functionality across
+                                Android and iOS through thorough testing. Followed MVVM and GetX architecture for clean,
+                                maintainable code and successfully deployed updates to both the Apple App Store and
+                                Google Play Store.</p>
+                        </div>
+                    </li>
+                    <li class="tl-item" data-reveal>
+                        <p class="tl-date">Apr 2023 – May 2024</p>
+                        <div class="tl-card">
+                            <h3>Freelance Flutter Developer</h3>
+                            <p class="tl-meta"><strong>Fiverr</strong> · Remote</p>
+                            <p>Delivered 4 client projects: custom, responsive Flutter UIs and Adobe XD app designs,
+                                working directly with clients on requirements, revisions, and delivery.</p>
+                        </div>
+                    </li>
+                    <li class="tl-item" data-reveal>
+                        <p class="tl-date">Mar 2023 – May 2023</p>
+                        <div class="tl-card">
+                            <h3>Flutter Developer</h3>
+                            <p class="tl-meta"><strong>Zee Palm</strong> · Internship · Remote</p>
+                            <p>Implemented MVC architecture and GetX for scalable state management. Translated complex
+                                UI designs into responsive Flutter code and converted static mockups into fully
+                                functional, dynamic applications.</p>
+                        </div>
+                    </li>
+                    <li class="tl-item" data-reveal>
+                        <p class="tl-date">Oct 2022 – Feb 2023</p>
+                        <div class="tl-card">
+                            <h3>Flutter Developer</h3>
+                            <p class="tl-meta"><strong>Zai Systems</strong> · Internship · Remote</p>
+                            <p>Developed responsive Flutter interfaces from scratch, integrated Flutter packages for
+                                interactive features, and improved code quality through refactoring and code reviews,
+                                using Git and GitHub for version control.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">What are my</p>
+                    <h2 id="skills-title">Skills</h2>
+                </div>
+
+                <h3 class="sub-title">Core Stack</h3>
+                <ul class="core-stack" data-reveal>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-dart"/></svg>Dart</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-flutter"/></svg>Flutter</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-firebase"/></svg>Firebase</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-python"/></svg>Python</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-fastapi"/></svg>FastAPI</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-postgresql"/></svg>PostgreSQL</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-openai"/></svg>OpenAI</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-android"/></svg>Android</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-apple"/></svg>iOS</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub</li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-figma"/></svg>Figma</li>
+                </ul>
+
+                <div class="skill-groups">
+                    <div class="skill-group" data-reveal>
+                        <h3><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>Mobile</h3>
+                        <ul class="chips">
+                            <li>Flutter</li>
+                            <li>Dart</li>
+                            <li>Flutter Web</li>
+                            <li>Cubit/BLoC</li>
+                            <li>GetX</li>
+                            <li>Clean Architecture</li>
+                            <li>GoRouter</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group" data-reveal>
+                        <h3><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg></span>Backend</h3>
+                        <ul class="chips">
+                            <li>Python/FastAPI</li>
+                            <li>PostgreSQL</li>
+                            <li>REST APIs</li>
+                            <li>Supabase</li>
+                            <li>Firebase (Auth, FCM, Crashlytics)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group" data-reveal>
+                        <h3><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span>Healthcare</h3>
+                        <ul class="chips">
+                            <li>HIPAA Audit Logging</li>
+                            <li>WCAG 2.2</li>
+                            <li>Apple HealthKit</li>
+                            <li>Google Health Connect</li>
+                            <li>Telehealth</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group" data-reveal>
+                        <h3><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg></span>Integrations</h3>
+                        <ul class="chips">
+                            <li>OpenAI API</li>
+                            <li>Google Maps/Places</li>
+                            <li>Jitsi</li>
+                            <li>Agora</li>
+                            <li>CallKit</li>
+                            <li>Apple Pay</li>
+                            <li>ClickPay</li>
+                            <li>Tap Payments</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group" data-reveal>
+                        <h3><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-cog"/></svg></span>DevOps &amp; Testing</h3>
+                        <ul class="chips">
+                            <li>GitHub Actions</li>
+                            <li>Codemagic</li>
+                            <li>Coolify</li>
+                            <li>Git</li>
+                            <li>flutter_test</li>
+                            <li>bloc_test</li>
+                            <li>pytest</li>
+                            <li>Agile/Scrum</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group" data-reveal>
+                        <h3><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg></span>Design</h3>
+                        <ul class="chips">
+                            <li>Figma</li>
+                            <li>Adobe XD</li>
+                            <li>Adobe Illustrator</li>
+                            <li>UI/UX Design</li>
+                        </ul>
                     </div>
                 </div>
-            `;
-            projectContainer.insertAdjacentHTML("beforeend", html);
-        });
-
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("is-visible");
-                    revealObserver.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12 });
-
-        document.querySelectorAll(".reveal-on-scroll").forEach((item) => revealObserver.observe(item));
-
-        document.querySelectorAll(".project-image img, .featured-image-wrap img").forEach((img) => {
-            if (img.complete) {
-                img.classList.add("loaded");
-            } else {
-                img.addEventListener("load", () => img.classList.add("loaded"));
-            }
-        });
-    </script>
-
-    <!-- Badge data fetching from badge_data.js START -->
-    <script src="badges_data.js"></script>
-    <script>
-        const badgeContainer = document.getElementById("badgeContainer");
-
-        badges.forEach(badge => {
-            const alt = badge.alt || badge.title.replace(/\n/g, " ");
-            // Entries with `card` render a plain text card (no image) in place of a badge
-            const visual = badge.card
-                ? `<div class="cert-info-card tilt">
-                        <strong>${badge.card.heading}</strong>
-                        <span>${badge.card.detail}</span>
-                        <small>${badge.card.note}</small>
-                    </div>`
-                : `<img src="${badge.image}" width="100" height="100" alt="${alt}" class="img-fluid${badge.link ? " tilt" : ""}" loading="lazy">`;
-            const content = `
-                    ${visual}
-                    <h4 class="font-rami py-2">${badge.title.replace(/\n/g, "<br>")}</h4>`;
-            // Entries without a public verification page render without a link (info cards keep the badges' hover jitter)
-            const badgeHTML = `
-            <div class="col-sm-2 pb-3">
-                ${badge.link
-                    ? `<a href="${badge.link}" target="_blank" rel="noopener noreferrer" class="link-clean">${content}</a>`
-                    : `<div class="badge-static">${content}</div>`}
             </div>
-        `;
-            badgeContainer.insertAdjacentHTML("beforeend", badgeHTML);
-        });
-    </script>
-    <!-- Badge data fetching END -->
+        </section>
 
+        <!-- Projects -->
+        <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">selected work</p>
+                    <h2 id="projects-title">Projects</h2>
+                    <p class="section-intro">A curated showcase of Flutter applications, UI concepts, animations,
+                        Firebase integrations, payment flows, and production-focused mobile app work.</p>
+                </div>
+
+                <ul class="stat-cards" data-reveal>
+                    <li><strong>25+</strong><span>Flutter Projects</span></li>
+                    <li><strong>3+</strong><span>Years Experience</span></li>
+                    <li><strong>iOS + Android</strong><span>Cross Platform</span></li>
+                    <li><strong>Healthcare</strong><span>Production Domain</span></li>
+                </ul>
+
+                <div class="block-title">
+                    <h3>Featured Projects</h3>
+                    <p>Latest polished work</p>
+                </div>
+                <div class="project-grid featured" id="featured-projects-container"></div>
+
+                <div class="block-title">
+                    <h3>Project Library</h3>
+                    <p>Browse the complete collection</p>
+                </div>
+                <div class="project-grid" id="projects-container"></div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section" id="certifications" aria-labelledby="certifications-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">certifications and</p>
+                    <h2 id="certifications-title">Achievements</h2>
+                </div>
+                <ul class="badge-grid" id="badgeContainer"></ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section section-alt" id="education" aria-labelledby="education-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">Where have I</p>
+                    <h2 id="education-title">Studied</h2>
+                </div>
+                <div class="edu-card" data-reveal>
+                    <span class="edu-icon"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></span>
+                    <div>
+                        <h3>Bachelor of Engineering in Computer Systems Engineering</h3>
+                        <p class="edu-school">Mehran University of Engineering and Technology</p>
+                        <p class="edu-meta"><span>2018 – 2022</span><span>CGPA 3.63/4.00</span></p>
+                        <h4 class="edu-sub">Activities</h4>
+                        <ul class="edu-activities">
+                            <li>Chair, ACM MUET Chapter</li>
+                            <li>Director of Graphic Design, Google Developer Student Clubs</li>
+                            <li>Graphic Design Head, Student Ambassadors' Club</li>
+                            <li>Graphic Designer, IEEE Instrumentation &amp; Measurement Society</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications -->
+        <section class="section" id="publications" aria-labelledby="publications-title">
+            <div class="wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">Blogs &amp;</p>
+                    <h2 id="publications-title">Publications</h2>
+                </div>
+                <article class="pub-card" data-reveal>
+                    <a class="pub-image"
+                        href="https://medium.com/@ShahzainAhmed/microsoft-innovative-educator-expert-miee-d3b133facfd3"
+                        target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="assets/news/miee.webp" width="800" height="445" loading="lazy" decoding="async"
+                            alt="">
+                    </a>
+                    <div class="pub-body">
+                        <p class="pub-source">Technical Blog at Medium/@ShahzainAhmed</p>
+                        <h3><a href="https://medium.com/@ShahzainAhmed/microsoft-innovative-educator-expert-miee-d3b133facfd3"
+                                target="_blank" rel="noopener">Microsoft Innovative Educator Expert (MIEE)</a></h3>
+                        <p>Are you a teacher looking for new ways to grow professionally and engage your students? then
+                            this program is for you. Microsoft Innovative Educator Expert (MIEE) is a Global program ...
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+            <div class="wrap contact-wrap">
+                <div class="section-head" data-reveal>
+                    <p class="kicker">Get in</p>
+                    <h2 id="contact-title">Touch</h2>
+                    <p class="section-intro">Open to Flutter and full-stack mobile roles in Pakistan, KSA, UAE, and
+                        remote international teams.</p>
+                </div>
+                <div class="contact-ctas">
+                    <a class="btn btn-primary btn-lg" href="mailto:shahzainahmed57@gmail.com">
+                        <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email Me</a>
+                    <a class="btn btn-secondary btn-lg" href="assets/Shahzain_Ahmed_Resume.pdf" target="_blank"
+                        rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-file-text"/></svg>View Resume</a>
+                </div>
+
+                <ul class="contact-cards">
+                    <li><a class="contact-card" href="mailto:shahzainahmed57@gmail.com">
+                            <span class="contact-icon brand-email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                            <span class="contact-name">Email</span>
+                            <span class="contact-handle">shahzainahmed57@gmail.com</span></a></li>
+                    <li><a class="contact-card" href="https://www.linkedin.com/in/shahzainahmed/" target="_blank" rel="noopener">
+                            <span class="contact-icon brand-linkedin"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+                            <span class="contact-name">LinkedIn</span>
+                            <span class="contact-handle">linkedin.com/in/shahzainahmed</span></a></li>
+                    <li><a class="contact-card" href="https://github.com/ShahzainAhmed" target="_blank" rel="noopener">
+                            <span class="contact-icon brand-github"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></span>
+                            <span class="contact-name">GitHub</span>
+                            <span class="contact-handle">github.com/ShahzainAhmed</span></a></li>
+                    <li><a class="contact-card" href="https://www.behance.net/shahzainahmed" target="_blank" rel="noopener">
+                            <span class="contact-icon brand-behance"><svg class="ic" aria-hidden="true"><use href="#i-behance"/></svg></span>
+                            <span class="contact-name">Behance</span>
+                            <span class="contact-handle">behance.net/shahzainahmed</span></a></li>
+                    <li><a class="contact-card" href="https://www.patreon.com/ShahzainAhmed" target="_blank" rel="noopener">
+                            <span class="contact-icon brand-patreon"><svg class="ic" aria-hidden="true"><use href="#i-patreon"/></svg></span>
+                            <span class="contact-name">Patreon</span>
+                            <span class="contact-handle">patreon.com/ShahzainAhmed</span></a></li>
+                    <li><a class="contact-card" href="https://www.tiktok.com/@fluttermotionlab" target="_blank" rel="noopener">
+                            <span class="contact-icon brand-tiktok"><svg class="ic" aria-hidden="true"><use href="#i-tiktok"/></svg></span>
+                            <span class="contact-name">TikTok</span>
+                            <span class="contact-handle">@fluttermotionlab</span>
+                            <span class="contact-desc">Flutter UI videos</span></a></li>
+                </ul>
+
+                <!-- <p class="contact-note">Based in Karachi, Pakistan · Usually replies within 24 hours</p> -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="footer">
+        <div class="wrap footer-inner">
+            <p class="footer-copy">&copy;2026 Shahzain Ahmed. All rights reserved</p>
+            <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"></span>SHAHZAIN
+                AHMED</a>
+            <ul class="footer-links">
+                <li><a class="icon-btn" href="mailto:shahzainahmed57@gmail.com" aria-label="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+                <li><a class="icon-btn" href="https://www.linkedin.com/in/shahzainahmed/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+                <li><a class="icon-btn" href="https://github.com/ShahzainAhmed" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+                <li><a class="icon-btn" href="https://www.behance.net/shahzainahmed" target="_blank" rel="noopener" aria-label="Behance"><svg class="ic" aria-hidden="true"><use href="#i-behance"/></svg></a></li>
+                <li><a class="icon-btn" href="https://www.patreon.com/ShahzainAhmed" target="_blank" rel="noopener" aria-label="Patreon"><svg class="ic" aria-hidden="true"><use href="#i-patreon"/></svg></a></li>
+                <li><a class="icon-btn" href="https://www.tiktok.com/@fluttermotionlab" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ic" aria-hidden="true"><use href="#i-tiktok-mono"/></svg></a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#home" aria-label="Back to top"><svg class="ic" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+
+    <script src="projects_data.js" defer></script>
+    <script src="badges_data.js" defer></script>
+    <script src="index.js" defer></script>
 </body>
 
 </html>
