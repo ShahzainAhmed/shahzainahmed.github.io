@@ -231,7 +231,7 @@ ol {
     transition: color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
-/* Hero and footer icons: brand-colour icon and crimson border on hover and keyboard focus */
+/* Footer icons: brand-colour icon and crimson border on hover and keyboard focus */
 .icon-btn:hover,
 .icon-btn:focus-visible {
     color: var(--brand);
@@ -461,7 +461,7 @@ ol {
 
 /* ---------- Hero ---------- */
 .hero {
-    padding: 72px 0 80px;
+    padding: 72px 0;
     background: radial-gradient(1100px 520px at 88% -12%, var(--tint), transparent 62%);
     scroll-margin-top: calc(var(--header-h) + 1px);
 }
@@ -470,7 +470,7 @@ ol {
     display: grid;
     grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr);
     gap: 64px;
-    align-items: center;
+    align-items: start;
 }
 
 .eyebrow {
@@ -568,14 +568,49 @@ ol {
     color: var(--muted);
 }
 
-.social-links {
-    display: flex;
-    gap: 8px;
-    margin-top: 36px;
+.hero-stats a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.hero-stats a strong {
+    transition: color .2s ease;
+}
+
+.hero-stats a:hover strong,
+.hero-stats a:focus-visible strong {
+    color: var(--acc);
+}
+
+.hero-stats a:hover span,
+.hero-stats a:focus-visible span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Text starts level with the photo; spare height is shared around the buttons, so the stats stay near the app tiles */
+@media (min-width: 761px) {
+    .hero-copy {
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 24px;
+    }
+
+    .hero h1 {
+        margin: 20px 0 28px;
+    }
+
+    .hero-ctas,
+    .hero-stats {
+        margin-top: auto;
+    }
 }
 
 .portrait {
     position: relative;
+    align-self: center;
     justify-self: end;
     width: 100%;
     max-width: 420px;
@@ -661,7 +696,7 @@ ol {
 
 /* App strip (jump links to the case studies) */
 .app-strip {
-    margin-top: 64px;
+    margin-top: 32px;
 }
 
 .app-strip ul {
@@ -2156,7 +2191,7 @@ a.badge:hover .badge-title {
 
     .hero-grid {
         grid-template-columns: minmax(0, 1fr);
-        gap: 44px;
+        gap: 36px;
     }
 
     .portrait {
@@ -2213,7 +2248,7 @@ a.badge:hover .badge-title {
 
     /* Swipeable strips */
     .app-strip {
-        margin-top: 44px;
+        margin-top: 28px;
     }
 
     .shots {
