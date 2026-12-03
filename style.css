@@ -771,7 +771,7 @@ ol {
 .sd-links path,
 .sd-phone-ear {
     fill: none;
-    stroke: var(--acc);
+    stroke: var(--line-2);
     stroke-width: 2;
     stroke-linecap: round;
 }
@@ -784,12 +784,27 @@ ol {
 
 .sd-node .sd-phone-body {
     fill: #fff;
-    stroke: var(--acc);
-    stroke-width: 2;
 }
 
 .sd-node .sd-skel {
     stroke: none;
+}
+
+.sd-node .sd-pill {
+    fill: #fff;
+    stroke-width: 1;
+}
+
+/* Crimson wire and node border, shown as the dot passes (timed with the dot in index.html) */
+.sd-links .sd-lit {
+    stroke: var(--acc);
+}
+
+.sd-node .sd-on > * {
+    fill: none;
+    stroke: var(--acc);
+    stroke-width: 2;
+    stroke-linecap: round;
 }
 
 .sd-flow circle {
@@ -2210,8 +2225,16 @@ a.badge:hover .badge-title {
     }
 
     .project-media::after,
-    .sd-flow {
+    .sd-flow,
+    .sd-lit,
+    .sd-on {
         display: none;
+    }
+
+    .sd-node .sd-phone-body,
+    .sd-phone-ear {
+        stroke: var(--acc);
+        stroke-width: 2;
     }
 
     .case:hover .shots img:nth-child(1) {
