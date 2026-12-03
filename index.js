@@ -129,27 +129,51 @@
     const settle = (el) => {
         el.removeAttribute('data-reveal');
         el.classList.remove('is-visible');
+        el.style.transitionDelay = '';
     };
     if (!('IntersectionObserver' in window) || reduceMotion.matches) {
         revealEls.forEach(settle);
     } else {
+        // visible: share of the element on screen before it starts; stagger and maxDelay in ms
+        const DEFAULT = { visible: 0.15, stagger: 120, maxDelay: 900 };
+        const EXPERIENCE = { visible: 0.2, stagger: 150, maxDelay: 1050 };
+        const timing = (el) => (el.closest('#experience') ? EXPERIENCE : DEFAULT);
+        // Items that appear together in a section start one after another
+        const nextStart = new Map();
+        const reveal = (el) => {
+            const section = el.closest('section');
+            const { stagger, maxDelay } = timing(el);
+            const now = performance.now();
+            const start = Math.min(Math.max(now, nextStart.get(section) || 0), now + maxDelay);
+            nextStart.set(section, start + stagger);
+            el.style.transitionDelay = `${Math.round(start - now)}ms`;
+            el.addEventListener('transitionend', (event) => {
+                if (event.target === el && event.propertyName === 'opacity') settle(el);
+            });
+            el.classList.add('is-visible');
+        };
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                if (entry.intersectionRatio < timing(el).visible - 0.01 || el.classList.contains('is-visible')) return;
                 // Cards in a swipe strip appear together, so none are blank when swiped to
-                const strip = entry.target.parentElement;
+                const strip = el.parentElement;
                 const group = strip.id === 'projects-container' && strip.scrollWidth > strip.clientWidth + 1
-                    ? strip.querySelectorAll('[data-reveal]:not(.is-visible)') : [entry.target];
-                group.forEach((el) => {
-                    el.addEventListener('transitionend', (event) => {
-                        if (event.target === el && event.propertyName === 'opacity') settle(el);
-                    });
-                    el.classList.add('is-visible');
-                    revealObserver.unobserve(el);
+                    ? strip.querySelectorAll('[data-reveal]:not(.is-visible)') : [el];
+                group.forEach((item) => {
+                    revealObserver.unobserve(item);
+                    reveal(item);
                 });
             });
-        }, { rootMargin: '0px 0px -6% 0px' });
-        revealEls.forEach((el) => revealObserver.observe(el));
+        }, { threshold: [DEFAULT.visible, EXPERIENCE.visible] });
+        // Anything the visitor can already see stays put, so it doesn't blink out and back in
+        const painted = performance.getEntriesByType('paint').length > 0;
+        revealEls.forEach((el) => {
+            const box = el.getBoundingClientRect();
+            if (painted && box.top < window.innerHeight && box.bottom > 0) settle(el);
+            else revealObserver.observe(el);
+        });
+        document.documentElement.classList.add('js');
     }
 
     /* ---------- Keyboard access for swipeable screenshot strips ---------- */

@@ -77,6 +77,21 @@ h4 {
 
 p {
     margin: 0;
+    text-wrap: pretty;
+}
+
+/* Browsers without these: balance short intros, and give the tagline a little more room */
+@supports not (text-wrap: pretty) {
+    .section-intro,
+    .case-intro {
+        text-wrap: balance;
+    }
+}
+
+@supports not (text-wrap: balance) {
+    .hero .lede {
+        max-width: 36ch;
+    }
 }
 
 ul,
@@ -216,10 +231,53 @@ ol {
     transition: color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
-.icon-btn:hover {
-    color: var(--acc);
+/* Hero and footer icons: brand-colour icon and crimson border on hover and keyboard focus */
+.icon-btn:hover,
+.icon-btn:focus-visible {
+    color: var(--brand);
     border-color: var(--acc);
     transform: translateY(-2px);
+}
+
+.hover-email {
+    --brand: #ea4335;
+}
+
+.hover-linkedin {
+    --brand: #0a66c2;
+}
+
+.hover-github {
+    --brand: #181717;
+}
+
+.hover-behance {
+    --brand: #1769ff;
+}
+
+.hover-patreon,
+.hover-tiktok {
+    --brand: #000000;
+}
+
+/* Multi-colour TikTok logo, faded in over the grey one (sized so the two line up) */
+.hover-tiktok {
+    position: relative;
+}
+
+.hover-tiktok .ic-color {
+    position: absolute;
+    inset: 0;
+    width: 1.1917em;
+    height: 1.1917em;
+    margin: auto;
+    opacity: 0;
+    transition: opacity .2s ease;
+}
+
+.hover-tiktok:hover .ic-color,
+.hover-tiktok:focus-visible .ic-color {
+    opacity: 1;
 }
 
 /* ---------- Header ---------- */
@@ -464,6 +522,7 @@ ol {
     color: var(--ink-2);
     max-width: 32ch;
     margin-bottom: 32px;
+    text-wrap: balance;
 }
 
 .lede mark {
@@ -843,7 +902,6 @@ ol {
     .stack-diagram {
         display: block;
         max-width: 460px;
-        margin-inline: auto;
         padding: 24px 16px;
     }
 
@@ -904,6 +962,14 @@ ol {
     font-size: 14px;
     font-weight: 500;
     color: var(--ink-2);
+    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+
+.pills li:hover,
+.pills li:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--acc);
+    box-shadow: var(--lift-shadow);
 }
 
 .pills .ic {
@@ -1042,6 +1108,29 @@ ol {
     background: var(--chip);
     color: var(--ink-2);
     font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+/* Tech stack: outlined chips, so they read differently from the grey feature tags */
+.tech-label {
+    margin-bottom: 10px;
+    color: var(--muted);
+}
+
+.tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 24px;
+}
+
+.tech li {
+    padding: 3px 10px;
+    border: 1px solid rgba(185, 28, 60, .32);
+    border-radius: 8px;
+    color: var(--ink-2);
+    font-size: 12.5px;
     font-weight: 500;
     line-height: 1.5;
 }
@@ -1275,6 +1364,7 @@ ol {
 }
 
 .core-stack li {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1293,16 +1383,62 @@ ol {
     width: 30px;
     height: 30px;
     color: var(--ink);
-    transition: color .25s ease;
+    transition: color .25s ease, opacity .25s ease;
 }
 
-.core-stack li:hover {
+/* Crimson border and official logo colours on hover and keyboard focus */
+.core-stack li:hover,
+.core-stack li:focus-visible {
     transform: translateY(-3px);
     border-color: var(--acc);
 }
 
-.core-stack li:hover .ic {
-    color: var(--acc);
+.core-stack li:hover .ic,
+.core-stack li:focus-visible .ic {
+    color: var(--brand);
+}
+
+.hover-dart {
+    --brand: #0175c2;
+}
+
+.hover-fastapi {
+    --brand: #009688;
+}
+
+.hover-postgresql {
+    --brand: #4169e1;
+}
+
+.hover-android {
+    --brand: #3ddc84;
+}
+
+.hover-openai,
+.hover-apple {
+    --brand: #000000;
+}
+
+/* Multi-colour logos: the colour version fades in as the dark one fades out */
+.has-color {
+    --brand: var(--ink);
+}
+
+.core-stack .ic-color {
+    position: absolute;
+    top: 18px;
+    left: calc(50% - 15px);
+    opacity: 0;
+}
+
+.has-color:hover .ic,
+.has-color:focus-visible .ic {
+    opacity: 0;
+}
+
+.core-stack .has-color:hover .ic-color,
+.core-stack .has-color:focus-visible .ic-color {
+    opacity: 1;
 }
 
 .skill-groups {
@@ -1593,8 +1729,7 @@ a.badge:hover .badge-title {
 .edu-card {
     display: flex;
     gap: 20px;
-    max-width: 880px;
-    margin-inline: auto;
+    max-width: 960px;
     padding: 28px;
     background: #fff;
     border: 1px solid var(--line);
@@ -1897,16 +2032,29 @@ a.badge:hover .badge-title {
     background: var(--acc);
 }
 
-/* ---------- Scroll reveal ---------- */
+/* ---------- Scroll reveal (index.js adds .js, so content stays visible without it) ---------- */
 .js [data-reveal] {
+    --reveal-time: .7s;
+    --reveal-ease: cubic-bezier(.22, 1, .36, 1);
     opacity: 0;
-    transform: translateY(20px);
-    transition: opacity .6s ease, transform .6s var(--ease);
+    transform: translateY(24px);
+    transition: none;
 }
 
 .js [data-reveal].is-visible {
     opacity: 1;
     transform: none;
+    transition: opacity var(--reveal-time) var(--reveal-ease), transform var(--reveal-time) var(--reveal-ease);
+}
+
+/* Experience reveals more slowly (its stagger and trigger are in index.js) */
+.js #experience [data-reveal] {
+    --reveal-time: .9s;
+    --reveal-ease: cubic-bezier(.25, .46, .45, .94);
+}
+
+.js #experience [data-reveal]:not(.is-visible) {
+    transform: translateY(32px);
 }
 
 /* ---------- Responsive ---------- */
@@ -2211,10 +2359,12 @@ a.badge:hover .badge-title {
 
     .btn:hover,
     .icon-btn:hover,
+    .icon-btn:focus-visible,
     .app-strip a:hover,
     .case:hover,
     .tl-card:hover,
     .core-stack li:hover,
+    .core-stack li:focus-visible,
     .skill-group:hover,
     .project-card:hover,
     .edu-card:hover,
@@ -2222,6 +2372,12 @@ a.badge:hover .badge-title {
     .contact-card:hover,
     .stat-cards li:hover {
         transform: none;
+    }
+
+    .pills li:hover,
+    .pills li:focus-visible {
+        transform: none;
+        box-shadow: none;
     }
 
     .project-media::after,
