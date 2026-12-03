@@ -27,20 +27,9 @@ function toggle_onclick($win, $navbar, width) {
 
 var typed = new Typed('#typed', {
     strings: [
-        'Mobile App Developer',
+        'Full Stack Mobile Engineer',
         'Flutter Developer',
-        'Android &amp; iOS Developer'
-    ],
-    typeSpeed: 50,
-    backSpeed: 50,
-    loop: true
-});
-
-var typed_2 = new Typed('#typed_2', {
-    strings: [
-        'Mobile App Developer',
-        'Flutter Developer',
-        'Android &amp; iOS Developer'
+        'FastAPI &amp; AI Integrations'
     ],
     typeSpeed: 50,
     backSpeed: 50,
@@ -49,9 +38,11 @@ var typed_2 = new Typed('#typed_2', {
 
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
+        const target = this.getAttribute('href');
+        if (target === '#') return;
         e.preventDefault();
 
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
+        document.querySelector(target).scrollIntoView({
             behavior: 'smooth'
         });
     });

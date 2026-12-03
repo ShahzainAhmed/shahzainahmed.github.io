@@ -1,4 +1,5 @@
 const badges = [
+    { card: { heading: "IELTS Academic", detail: "Band 7.0 · CEFR C1", note: "British Council, 2023" }, title: "IELTS Academic 7.0 (C1 Proficient)", link: null },
     { image: "assets/work/badges/badge1.png", title: "MCT Trainer 2022", link: "https://www.credly.com/badges/dc7328bc-4a42-463b-8fa5-7f40f7815242/public_url" },
     { image: "assets/work/badges/badge2.png", title: "MCT Trainer 2021", link: "https://www.credly.com/badges/2141e0c4-dce3-4527-8067-f687d6ad1abf/public_url" },
     { image: "assets/work/badges/badge6.png", title: "MCT Trainer 2020", link: "https://www.credly.com/badges/f7658ee8-d100-4129-9df7-fc8af005b380/public_url" },
