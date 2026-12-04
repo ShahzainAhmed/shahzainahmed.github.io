@@ -32,6 +32,7 @@
     --radius: 20px;
     --ease: cubic-bezier(.2, .7, .2, 1);
     --lift-shadow: 0 24px 50px -28px rgba(24, 24, 27, .32);
+    --card-transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
 }
 
 /* ---------- Base ---------- */
@@ -717,7 +718,7 @@ ol {
     border: 1px solid var(--line);
     border-radius: 18px;
     text-decoration: none;
-    transition: transform .25s var(--ease), border-color .25s ease, box-shadow .25s ease;
+    transition: var(--card-transition);
 }
 
 .app-strip a:hover {
@@ -795,18 +796,101 @@ ol {
 
 .about-layout {
     display: grid;
-    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    gap: 56px;
-    align-items: center;
+    grid-template-columns: minmax(0, 558fr) minmax(0, 506fr);
+    column-gap: 56px;
 }
 
-.about-body {
-    max-width: 720px;
+.about-actions,
+.stack-diagram {
+    grid-column: 1 / -1;
+}
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 20px;
+    margin-top: 14px;
+}
+
+.glance {
+    grid-area: 1 / 2;
+    align-self: start;
+    padding: 20px 28px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: var(--card-transition);
+}
+
+.glance:hover {
+    border-color: var(--acc);
+}
+
+.glance h3 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.glance-stats {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 14px 16px;
+    margin: 12px 0 14px;
+}
+
+.glance-stats strong {
+    display: block;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -.02em;
+    line-height: 1.15;
+}
+
+.glance-stats span {
+    display: block;
+    font-size: 13.5px;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+/* Same chip as the project tags in "Problems I've solved", a little smaller */
+.glance-stats small {
+    display: block;
+    width: fit-content;
+    margin-top: 6px;
+    padding: 2px 10px;
+    font-size: 12px;
+}
+
+.glance-status {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+.glance-keep {
+    white-space: nowrap;
+}
+
+.glance-status::before {
+    content: "";
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #16a34a;
 }
 
 .stack-diagram {
     width: 100%;
-    padding: 24px 20px;
+    margin-top: 56px;
+    padding: 32px;
     background: #fff;
     border: 1px solid var(--line);
     border-radius: var(--radius);
@@ -814,6 +898,7 @@ ol {
 
 .stack-diagram svg {
     display: block;
+    overflow: visible;
     width: 100%;
     height: auto;
 }
@@ -823,125 +908,175 @@ ol {
 }
 
 .stack-head {
-    margin-bottom: 20px;
-}
-
-.stack-head .kicker {
-    font-size: 12px;
+    margin-bottom: 24px;
 }
 
 .stack-head h3 {
-    margin-top: 6px;
-    font-size: 21px;
+    font-size: 26px;
     font-weight: 800;
     letter-spacing: -.02em;
-    line-height: 1.25;
 }
 
+.stack-head p {
+    margin-top: 6px;
+    color: var(--muted);
+}
+
+/* "How I ship" loop: one shared timeline, set in index.html */
 .stack-diagram text {
-    fill: var(--ink);
-    font-size: 13px;
-    font-weight: 600;
-    text-anchor: middle;
-    dominant-baseline: central;
-}
-
-.stack-diagram .sd-sub {
+    fill: var(--muted);
     font-size: 12px;
     font-weight: 500;
-    fill: var(--muted);
+    text-anchor: middle;
 }
 
-.stack-diagram .sd-steps text {
-    font-size: 10.5px;
-    font-weight: 500;
-    fill: var(--muted);
+.stack-diagram .sd-name {
+    fill: var(--ink);
+    font-size: 15.5px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+}
+
+.stack-diagram .sd-what {
+    fill: var(--ink-2);
+    font-size: 12.5px;
+}
+
+.stack-diagram .sd-note {
+    font-size: 12.5px;
+}
+
+.stack-diagram .sd-strong {
+    fill: var(--ink);
+    font-weight: 600;
+}
+
+.stack-diagram .sd-verdict {
+    fill: var(--ink);
+    font-weight: 600;
 }
 
 .stack-diagram .sd-start {
     text-anchor: start;
 }
 
-.sd-links path,
-.sd-phone-ear {
+.sd-wire path,
+.sd-wire-on path,
+.sd-fail,
+.sd-fail-head,
+.sd-return,
+.sd-icon,
+.sd-mark,
+.sd-result {
     fill: none;
-    stroke: var(--line-2);
+    stroke: #a8a29e;
     stroke-width: 2;
     stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
-.sd-node rect {
-    fill: var(--chip);
+.sd-fail {
+    stroke-dasharray: 2 5;
+}
+
+.sd-icon,
+.sd-wire-on path {
+    stroke: var(--acc);
+}
+
+.sd-icon {
+    stroke-width: 2.6;
+}
+
+.sd-mark {
+    stroke: #fff;
+    stroke-width: 3;
+}
+
+.sd-result {
+    stroke-width: 5;
+}
+
+.sd-card {
+    fill: var(--alt);
+    stroke: var(--line);
+    stroke-width: 1.5;
+}
+
+.sd-ring {
+    fill: #fff;
     stroke: var(--line-2);
     stroke-width: 1.5;
 }
 
-.sd-node .sd-phone-body {
-    fill: #fff;
-}
-
-.sd-node .sd-skel {
-    stroke: none;
-}
-
-.sd-node .sd-pill {
-    fill: #fff;
-    stroke-width: 1;
-}
-
-/* Crimson wire and node border, shown as the dot passes (timed with the dot in index.html) */
-.sd-links .sd-lit {
-    stroke: var(--acc);
-}
-
-.sd-node .sd-on > * {
-    fill: none;
-    stroke: var(--acc);
-    stroke-width: 2;
-    stroke-linecap: round;
-}
-
-.sd-flow circle {
+.sd-dot,
+.sd-pulse {
     fill: var(--acc);
 }
 
-.sd-apple {
-    color: #000;
+/* A stage while the dot is there. Red and green are only for the gate's result */
+.sd-state rect {
+    stroke-width: 2;
 }
 
-/* Not enough room side by side: diagram goes under the text */
-@media (max-width: 1100px) {
-    .about-layout {
-        grid-template-columns: minmax(0, 1fr);
-    }
+.sd-lit rect {
+    fill: var(--tint);
+    stroke: var(--acc);
+}
 
-    .stack-diagram {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) 400px;
-        gap: 28px;
-        align-items: center;
-        max-width: 720px;
-    }
+.sd-lit circle {
+    fill: var(--acc);
+}
 
-    .stack-head {
-        margin-bottom: 0;
-    }
+.sd-failed rect {
+    fill: #fef2f2;
+    stroke: #dc2626;
+}
+
+.sd-failed circle {
+    fill: #dc2626;
+}
+
+.sd-failed .sd-result,
+.sd-arc-on path {
+    stroke: #dc2626;
+}
+
+.sd-pass rect {
+    fill: #f0fdf4;
+    stroke: #16a34a;
+}
+
+.sd-pass circle {
+    fill: #16a34a;
+}
+
+.sd-pass .sd-result {
+    stroke: #16a34a;
 }
 
 /* Phones and small tablets: vertical version of the diagram */
 @media (max-width: 899px) {
     .about-layout {
-        gap: 44px;
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .stack-diagram {
-        display: block;
+    .glance {
+        grid-area: auto;
+        width: 100%;
         max-width: 460px;
+        margin-top: 32px;
         padding: 24px 16px;
     }
 
-    .stack-head {
-        margin-bottom: 24px;
+    .glance-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .stack-diagram {
+        max-width: 460px;
+        margin-top: 44px;
+        padding: 24px 16px;
     }
 
     .stack-diagram .sd-horizontal {
@@ -950,17 +1085,8 @@ ol {
 
     .stack-diagram .sd-vertical {
         display: block;
-        max-width: 360px;
+        max-width: 380px;
         margin-inline: auto;
-    }
-
-    .sd-vertical text {
-        font-size: 14px;
-    }
-
-    .stack-diagram .sd-vertical .sd-sub,
-    .stack-diagram .sd-vertical .sd-steps text {
-        font-size: 12.5px;
     }
 }
 
@@ -974,6 +1100,7 @@ ol {
 }
 
 .about-body>p:not(.about-role) {
+    max-width: 31em;
     font-size: 18px;
     color: var(--ink-2);
     margin-bottom: 18px;
@@ -983,7 +1110,6 @@ ol {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin: 28px 0 32px;
 }
 
 .pills li {
@@ -1021,7 +1147,7 @@ ol {
     border-radius: 28px;
     overflow: hidden;
     scroll-margin-top: calc(var(--header-h) + 24px);
-    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    transition: var(--card-transition);
 }
 
 .case:last-child {
@@ -1030,7 +1156,7 @@ ol {
 
 .case:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
+    border-color: var(--acc);
     box-shadow: 0 30px 60px -34px rgba(24, 24, 27, .3);
 }
 
@@ -1137,7 +1263,9 @@ ol {
 }
 
 .tags li,
-.chips li {
+.chips li,
+.fix-tag,
+.glance-tag {
     padding: 5px 12px;
     border-radius: 999px;
     background: var(--chip);
@@ -1231,6 +1359,69 @@ ol {
     transform: translateY(-2px);
 }
 
+/* ---------- Problems I've solved ---------- */
+/* Same background as Production Apps above, so the two read as one block */
+#problems_solved {
+    padding-top: 0;
+}
+
+.fix-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.fix-card {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: var(--card-transition);
+}
+
+.fix-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--acc);
+    box-shadow: var(--lift-shadow);
+}
+
+.fix-tag {
+    width: fit-content;
+    margin-bottom: 16px;
+}
+
+.fix-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+/* Side by side: room for two-line titles, so the cards line up */
+@media (min-width: 1101px) {
+    .fix-card h3 {
+        min-height: 2.5em;
+    }
+}
+
+.fix-card dl {
+    margin: 0;
+}
+
+.fix-card dt {
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--acc);
+}
+
+.fix-card dd {
+    margin: 4px 0 0;
+    font-size: 15.5px;
+    color: var(--muted);
+}
+
 /* ---------- Experience (timeline) ---------- */
 .timeline {
     position: relative;
@@ -1285,12 +1476,12 @@ ol {
     background: #fff;
     border: 1px solid var(--line);
     border-radius: 18px;
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .tl-card:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
+    border-color: var(--acc);
     box-shadow: var(--lift-shadow);
 }
 
@@ -1411,7 +1602,7 @@ ol {
     font-size: 13.5px;
     font-weight: 600;
     color: var(--ink-2);
-    transition: transform .25s ease, border-color .25s ease, color .25s ease;
+    transition: var(--card-transition);
 }
 
 .core-stack .ic {
@@ -1488,12 +1679,12 @@ ol {
     background: #fff;
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .skill-group:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
+    border-color: var(--acc);
     box-shadow: var(--lift-shadow);
 }
 
@@ -1540,12 +1731,12 @@ ol {
     background: #fff;
     border: 1px solid var(--line);
     border-radius: 16px;
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .stat-cards li:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
+    border-color: var(--acc);
     box-shadow: var(--lift-shadow);
 }
 
@@ -1601,12 +1792,11 @@ ol {
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .project-card:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
     box-shadow: var(--lift-shadow);
 }
 
@@ -1656,6 +1846,7 @@ ol {
 }
 
 .project-body p {
+    text-wrap: wrap;
     margin-bottom: 18px;
     font-size: 14.5px;
     color: var(--muted);
@@ -1698,7 +1889,7 @@ ol {
     line-height: 1.35;
 }
 
-a.badge:hover .badge-title {
+.badge:hover .badge-title {
     color: var(--acc);
 }
 
@@ -1769,12 +1960,12 @@ a.badge:hover .badge-title {
     background: #fff;
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .edu-card:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
+    border-color: var(--acc);
     box-shadow: var(--lift-shadow);
 }
 
@@ -1854,12 +2045,12 @@ a.badge:hover .badge-title {
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .pub-card:hover {
     transform: translateY(-4px);
-    border-color: var(--line-2);
+    border-color: var(--acc);
     box-shadow: var(--lift-shadow);
 }
 
@@ -1929,7 +2120,7 @@ a.badge:hover .badge-title {
     border: 1px solid var(--line);
     border-radius: 18px;
     text-decoration: none;
-    transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+    transition: var(--card-transition);
 }
 
 .contact-card:hover {
@@ -2103,6 +2294,10 @@ a.badge:hover .badge-title {
 @media (max-width: 1100px) {
     .case-body {
         padding: 40px 36px 36px;
+    }
+
+    .fix-cards {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
@@ -2398,6 +2593,7 @@ a.badge:hover .badge-title {
     .app-strip a:hover,
     .case:hover,
     .tl-card:hover,
+    .fix-card:hover,
     .core-stack li:hover,
     .core-stack li:focus-visible,
     .skill-group:hover,
@@ -2415,17 +2611,21 @@ a.badge:hover .badge-title {
         box-shadow: none;
     }
 
-    .project-media::after,
-    .sd-flow,
-    .sd-lit,
-    .sd-on {
+    .project-media::after {
         display: none;
     }
 
-    .sd-node .sd-phone-body,
-    .sd-phone-ear {
-        stroke: var(--acc);
-        stroke-width: 2;
+    .sd-dot,
+    .sd-pulse,
+    .sd-lit,
+    .sd-failed,
+    .sd-wire-on,
+    .sd-arc-on {
+        display: none;
+    }
+
+    .sd-pass {
+        opacity: 1 !important;
     }
 
     .case:hover .shots img:nth-child(1) {
